@@ -1,0 +1,306 @@
+customer_id,first_name,last_name,email,phone,city,region,signup_date,customer_segment
+C0001,Ananya,Sharma,ananya.sharma1@outlook.com,+916958682846,Kolkata,East,2023-07-29,Small Business
+C0002,Tara,Das,,+916127978094,Mumbai,West,2024-03-23,Consumer
+C0003,Dev,Khan,dev.khan3@outlook.com,+919075280817,Jaipur,North,2025-05-09,Consumer
+C0004,Advik,Khan,advik.khan4@gmail.com,+919259052811,Kolkata,East,2025-05-15,Corporate
+C0005, ARJUN ,Iyer,arjun.iyer5@yahoo.com,+916438989805,Bengaluru,South,2025-02-17,Consumer
+C0006,Aditi,Joshi,aditi.joshi6@yahoo.com,+919466589567,Kolkata,East,2025-07-29,Small Business
+C0007,Ananya,Bose,ananya.bose7@gmail.com,+918370996465,Pune,West,2025-01-10,Small Business
+C0008,Rohan,Mehta,rohan.mehta8@gmail.com,+918840104345,Delhi,North,2024-08-15,Consumer
+C0009,Saanvi,Joshi,saanvi.joshi9@example.in,+917193887545,Chandigarh,North,2025-01-17,Consumer
+C0010,Aditi,Mukherjee,aditi.mukherjee10@yahoo.com,+919014295294,Hyderabad,South,2023-05-27,Small Business
+C0011,Meera,Nair,meera.nair11@outlook.com,+917985392498,Chennai,South,2024-07-06,Small Business
+C0012, TARA ,Patel,,+916983753977,Kolkata,East,2024-10-08,Corporate
+C0013,Arjun,Das,arjun.das13@yahoo.com,+916913224047,Hyderabad,South,2025-10-19,Corporate
+C0014,Advik,Iyer,advik.iyer14@outlook.com,+917059257080,Patna,East,2024-06-22,Small Business
+C0015,Neil,Reddy,neil.reddy15@yahoo.com,+916941975480,Mumbai,West,2025-11-09,Corporate
+C0016,Ishaan,Rao,ishaan.rao16@gmail.com,+916656448479,Jaipur,North,2023-11-24,Small Business
+C0017,Myra,Khan,myra.khan17@example.in,+917639042338,Jaipur,North,2025-08-16,Small Business
+C0018,Arjun,Nair,arjun.nair18@gmail.com,+918927923735,Jaipur,North,2024-06-30,Small Business
+C0019,Vivaan,Das,vivaan.das19@example.in,+916679282378,Bhubaneswar,East,2023-01-07,Small Business
+C0020,Arjun,Nair,arjun.nair20@gmail.com,+919738848790,Hyderabad,South,2024-09-03,Small Business
+C0021,Dev,Khan,dev.khan21@outlook.com,+917605947756,Bengaluru,South,2023-01-02,Small Business
+C0022,Vivaan,Gupta,vivaan.gupta22@gmail.com,+919990448177,Chandigarh,North,2024-09-21,Consumer
+C0023,Diya,Patel,diya.patel23@gmail.com,+919143519183,Chandigarh,North,2023-05-22,Small Business
+C0024,Kabir,Iyer,kabir.iyer24@outlook.com,+917138409539,Ahmedabad,West,2025-05-16,Consumer
+C0025,Tara,Rao,tara.rao25@yahoo.com,+917713658874,Hyderabad,South,2025-02-03,Corporate
+C0026,Dev,Gupta,dev.gupta26@outlook.com,+916965067727,Delhi,North,2024-11-23,Consumer
+C0027,Neil,Nair,neil.nair27@outlook.com,+916030884438,Bengaluru,South,2023-05-01,Consumer
+C0028,Ishaan,Bose,ishaan.bose28@yahoo.com,+916304330003,Jaipur,North,2024-05-02,Corporate
+C0029,Kiara,Patel,kiara.patel29@example.in,+917043665192,Chennai,South,2025-04-13,Consumer
+C0030,Ananya,Das,ananya.das30@yahoo.com,+917819256337,Pune,West,2025-08-14,Small Business
+C0031,Diya,Chatterjee,diya.chatterjee31@gmail.com,+917729245242,Jaipur,North,2024-11-25,Consumer
+C0032,Saanvi,Patel,saanvi.patel32@example.in,+916602078388,Chennai,South,2024-01-11,Corporate
+C0033,Advik,Patel,,+919470429115,Jaipur,North,2023-07-20,Consumer
+C0034,Tara,Joshi,tara.joshi34@gmail.com,+919978715881,Delhi,North,2023-12-07,Corporate
+C0035,Kiara,Gupta,kiara.gupta35@example.in,+919875962612,Bengaluru,South,2023-12-04,Corporate
+C0036,Aarav,Reddy,aarav.reddy36@example.in,+917225136114,Bhubaneswar,East,2025-09-23,Consumer
+C0037,Rohan,Singh,rohan.singh37@gmail.com,+918487560384,Hyderabad,South,2023-05-05,Small Business
+C0038,Vivaan,Sharma,vivaan.sharma38@example.in,+918159725924,Jaipur,North,2023-11-19,Consumer
+C0039,Dev,Das,dev.das39@gmail.com,12345,Bengaluru,South,2024-04-26,Corporate
+C0040,Ananya,Bose,ananya.bose40@gmail.com,+918660223333,Bengaluru,South,2025-05-08,Small Business
+C0041,Neil,Khan,neil.khan41@yahoo.com,+916877286584,Patna,East,2024-10-05,Consumer
+C0042,Arjun,Reddy,arjun.reddy42@yahoo.com,+917963764597,Chennai,South,2023-05-29,Consumer
+C0043,Advik,Khan,advik.khan43@gmail.com,+918309122187,Delhi,North,2025-11-02,Corporate
+C0044,Kabir,Bose,kabir.bose44@gmail.com,+919776436931,Kolkata,East,2025-01-26,Corporate
+C0045,Meera,Gupta,meera.gupta45@gmail.com,+918868450609,Patna,East,2024-09-05,Small Business
+C0046,Ananya,Bose,ananya.bose46@yahoo.com,+916495762348,Bengaluru,South,2023-11-15,Corporate
+C0047,Ira,Khan,ira.khan47@yahoo.com,+916874443787,Hyderabad,South,2024-06-24,Small Business
+C0048,Kiara,Singh,kiara.singh48@gmail.com,+918724230947,Chandigarh,North,2024-07-20,Consumer
+C0049,Aarav,Mukherjee,aarav.mukherjee49@yahoo.com,+916693989311,Hyderabad,South,2025-06-23,Small Business
+C0050,Myra,Nair,myra.nair50@gmail.com,+916323169889,Jaipur,North,2023-11-02,Small Business
+C0051,Diya,Joshi,diya.joshi51@outlook.com,+917845919895,Kolkata,East,2023-03-27,Corporate
+C0052,Aditi,Bose,aditi.bose52@yahoo.com,+916902271852,Jaipur,North,2024-05-26,Small Business
+C0053,Ananya,Mukherjee,ananya.mukherjee53@outlook.com,+919976125337,Mumbai,West,2023-11-29,Consumer
+C0054,Myra,Sharma,myra.sharma54@yahoo.com,+919360324392,Chennai,South,2024-05-23,Corporate
+C0055,Meera,Rao,meera.rao55@example.in,+919745927824,Delhi,North,2025-08-21,Consumer
+C0056,Rohan,Joshi,rohan.joshi56@yahoo.com,+917310784794,Mumbai,West,2024-04-01,Consumer
+C0057,Rohan,Reddy,rohan.reddy57@yahoo.com,+919712367625,Kolkata,East,2024-07-25,Corporate
+C0058,Dev,Reddy,dev.reddy58@gmail.com,12345,Bhubaneswar,East,2024-01-01,Small Business
+C0059,Arjun,Sharma,arjun.sharma59@example.in,+917484714820,Jaipur,North,2024-10-04,Corporate
+C0060,Riya,Nair,riya.nair60@example.in,+919863343401,Jaipur,North,2024-01-25,Corporate
+C0061,Diya,Mehta,diya.mehta61@gmail.com,+918233040884,Ahmedabad,West,2024-02-08,Corporate
+C0062,Myra,Das,myra.das62@yahoo.com,+918849227494,Kolkata,East,2024-09-07,Small Business
+C0063,Ira,Chatterjee,ira.chatterjee63@yahoo.com,+917728296502,Ahmedabad,West,2024-08-28,Small Business
+C0064,Kabir,Patel,kabir.patel64@example.in,+918909058412,Ahmedabad,West,2023-12-23,Small Business
+C0065,Neil,Singh,neil.singh65@gmail.com,+917305132983,Pune,West,2024-03-06,Corporate
+C0066,Neil,Khan,neil.khan66@example.in,+917897456484,Bhubaneswar,East,2024-03-13,Small Business
+C0067,Kiara,Rao,kiara.rao67@gmail.com,+917218853328,Hyderabad,South,2024-11-17,Consumer
+C0068,Saanvi,Chatterjee,saanvi.chatterjee68@outlook.com,+919464161270,Kolkata,East,2023-10-29,Consumer
+C0069,Diya,Patel,diya.patel69@gmail.com,+917955997540,Pune,West,2024-02-03,Small Business
+C0070, REYANSH ,Gupta,reyansh.gupta70@outlook.com,+916633814084,Ahmedabad,West,2023-01-12,Consumer
+C0071,Myra,Patel,myra.patel71@example.in,+916215686308,Hyderabad,South,2024-05-25,Consumer
+C0072,Advik,Iyer,advik.iyer72@yahoo.com,+919243774098,Pune,West,2025-10-30,Corporate
+C0073,Tara,Gupta,tara.gupta73@example.in,+917933034905,Chennai,South,2024-05-21,Small Business
+C0074,Arjun,Rao,,+917179387055,Pune,West,2023-06-08,Small Business
+C0075,Ira,Patel,ira.patel75@yahoo.com,+917373142116,Patna,East,2023-06-15,Consumer
+C0076,Kabir,Patel,kabir.patel76@outlook.com,+919034047118,Mumbai,West,2023-05-12,Corporate
+C0077,Myra,Mukherjee,myra.mukherjee77@example.in,+916267429212,Mumbai,West,2025-05-10,Corporate
+C0078,Neil,Mehta,neil.mehta78@example.in,+918048612358,Delhi,North,2024-12-21,Corporate
+C0079,Reyansh,Joshi,reyansh.joshi79@outlook.com,+918096929657,Mumbai,West,2024-07-12,Corporate
+C0080,Kiara,Sharma,kiara.sharma80@yahoo.com,+918872790327,Ahmedabad,West,2025-04-08,Small Business
+C0081,Meera,Joshi,meera.joshi81@outlook.com,+918672573305,Ahmedabad,West,2023-02-25,Corporate
+C0082,Neil,Khan,neil.khan82@gmail.com,+918760588734,Chandigarh,North,2023-10-05,Corporate
+C0083,Meera,Sharma,meera.sharma83@example.in,+917405969000,Kolkata,East,2025-07-20,Corporate
+C0084, VIVAAN ,Rao,vivaan.rao84@yahoo.com,+919229857594,Pune,West,2024-05-31,Consumer
+C0085,Kiara,Sharma,kiara.sharma85@yahoo.com,+916963026855,Jaipur,North,2023-05-21,Small Business
+C0086,Diya,Rao,diya.rao86@outlook.com,+916856247605,Delhi,North,2023-11-09,Consumer
+C0087,Kabir,Gupta,kabir.gupta87@outlook.com,+917997305752,Jaipur,North,2024-06-08,Corporate
+C0088,Meera,Khan,meera.khan88@outlook.com,+917335901990,Delhi,North,2023-02-22,Corporate
+C0089,Neil,Chatterjee,neil.chatterjee89@example.in,+919070964768,Mumbai,West,2023-06-05,Small Business
+C0090,Saanvi,Das,saanvi.das90@gmail.com,+919419769846,Patna,East,2023-03-26,Corporate
+C0091,Tara,Reddy,tara.reddy91@gmail.com,+918173085046,Patna,East,2024-11-29,Consumer
+C0092,Myra,Joshi,myra.joshi92@gmail.com,+917861968817,Pune,West,2025-07-30,Small Business
+C0093,Kabir,Reddy,kabir.reddy93@yahoo.com,+918645323395,Hyderabad,South,2025-09-17,Corporate
+C0094,Myra,Joshi,myra.joshi94@yahoo.com,+919658080160,Kolkata,East,2023-06-27,Corporate
+C0095,Advik,Patel,advik.patel95@example.in,+917444812497,Mumbai,West,2025-10-09,Corporate
+C0096,Meera,Gupta,meera.gupta96@yahoo.com,+919426663902,Chennai,South,2024-11-28,Corporate
+C0097,Riya,Mehta,riya.mehta97@gmail.com,+918218897149,Kolkata,East,2023-06-25,Consumer
+C0098,Myra,Gupta,myra.gupta98@example.in,+918774131811,Hyderabad,South,2025-10-02,Corporate
+C0099,Aarav,Das,aarav.das99@outlook.com,+917736889606,Patna,East,2024-05-13,Corporate
+C0100,Neil,Mukherjee,neil.mukherjee100@yahoo.com,12345,Ahmedabad,West,2024-11-08,Corporate
+C0101,Advik,Singh,advik.singh101@yahoo.com,+916990153355,Kolkata,East,2024-01-30,Corporate
+C0102,Ananya,Mehta,ananya.mehta102@outlook.com,+916929364954,Hyderabad,South,2025-09-18,Corporate
+C0103,Neil,Rao,neil.rao103@gmail.com,+919576111591,Kolkata,East,2024-08-29,Consumer
+C0104,Aditi,Iyer,aditi.iyer104@gmail.com,+919040916238,Patna,East,2023-09-17,Corporate
+C0105, DIYA ,Sharma,diya.sharma105@outlook.com,+918739629302,Bhubaneswar,East,2023-07-30,Consumer
+C0106,Neil,Singh,neil.singh106@example.in,+917891799103,Pune,west ,2024-01-13,Consumer
+C0107,Arjun,Joshi,arjun.joshi107@gmail.com,+919530959836,Mumbai,West,2025-03-31,Corporate
+C0108,Ishaan,Khan,ishaan.khan108@outlook.com,+916640798731,Jaipur,North,2024-09-14,Consumer
+C0109,Saanvi,Das,saanvi.das109@outlook.com,+919331578385,Ahmedabad,West,2025-02-18,Corporate
+C0110,Advik,Singh,advik.singh110@yahoo.com,+918442244963,Ahmedabad,West,2023-05-04,Small Business
+C0111,Ananya,Rao,ananya.rao111@outlook.com,+917136646449,Hyderabad,South,2023-06-16,Consumer
+C0112,Saanvi,Iyer,saanvi.iyer112@outlook.com,+916011492154,Chandigarh,North,2025-07-11,Small Business
+C0113,Riya,Gupta,riya.gupta113@gmail.com,+916994182853,Bhubaneswar,East,2024-08-02,Small Business
+C0114,Advik,Das,advik.das114@yahoo.com,+919383695608,Hyderabad,South,2024-02-10,Corporate
+C0115, ANANYA ,Nair,ananya.nair115@outlook.com,+919901597465,Chennai,South,2023-10-19,Consumer
+C0116,Diya,Iyer,diya.iyer116@yahoo.com,+917886149718,Kolkata,East,2025-08-17,Small Business
+C0117,Ira,Mehta,ira.mehta117@yahoo.com,+918149511642,Ahmedabad,West,2025-10-08,Corporate
+C0118,Ishaan,Khan,ishaan.khan118@example.in,+919154799197,Chandigarh,North,2024-05-27,Consumer
+C0119,Ishaan,Patel,ishaan.patel119@yahoo.com,+918474961963,Delhi,North,2023-12-25,Corporate
+C0120,Dev,Chatterjee,dev.chatterjee120@yahoo.com,+916779489931,Ahmedabad,West,2025-06-11,Small Business
+C0121,Kiara,Das,kiara.das121@yahoo.com,+917753841726,Pune,West,2024-10-19,Small Business
+C0122,Ananya,Joshi,ananya.joshi122@yahoo.com,+917768002206,Hyderabad,South,2025-10-11,Corporate
+C0123,Reyansh,Joshi,reyansh.joshi123@example.in,+916378213925,Chandigarh,North,2024-05-31,Corporate
+C0124,Ananya,Rao,ananya.rao124@gmail.com,+918824629834,Ahmedabad,West,2025-08-04,Corporate
+C0125,Diya,Patel,diya.patel125@example.in,+918686110098,Bhubaneswar,east ,2023-04-16,Consumer
+C0126,Arjun,Nair,arjun.nair126@yahoo.com,+917881694278,Hyderabad,South,2025-09-19,Consumer
+C0127,Aarav,Chatterjee,aarav.chatterjee127@outlook.com,+917334661688,Hyderabad,South,2023-01-29,Small Business
+C0128,Myra,Das,myra.das128@gmail.com,+917981903597,Bengaluru,South,2023-11-12,Corporate
+C0129,Ira,Nair,ira.nair129@example.in,+919585112032,Bhubaneswar,East,2025-08-25,Consumer
+C0130,Advik,Nair,advik.nair130@example.in,+916818665301,Hyderabad,South,2025-11-06,Small Business
+C0131,Kabir,Joshi,not-an-email,+919318614428,Chandigarh,North,2024-11-27,Small Business
+C0132,Arjun,Joshi,arjun.joshi132@yahoo.com,+919118365242,Chandigarh,North,2025-09-29,Consumer
+C0133,Advik,Nair,advik.nair133@yahoo.com,+917427818730,Ahmedabad,West,2025-02-11,Corporate
+C0134,Vivaan,Joshi,vivaan.joshi134@outlook.com,+918455852189,Chennai,South,2024-04-23,Corporate
+C0135,Diya,Mukherjee,diya.mukherjee135@example.in,+917658195603,Ahmedabad,West,2023-11-08,Corporate
+C0136,Diya,Iyer,diya.iyer136@gmail.com,+919754619063,Bhubaneswar,East,2023-07-24,Small Business
+C0137,Advik,Sharma,advik.sharma137@example.in,+919740628617,Hyderabad,South,2023-11-13,Consumer
+C0138, KIARA ,Rao,kiara.rao138@yahoo.com,+918676878743,Patna,East,2025-03-25,Small Business
+C0139,Ishaan,Joshi,ishaan.joshi139@example.in,+917360049298,Patna,East,2025-09-26,Small Business
+C0140, DIYA ,Khan,diya.khan140@outlook.com,+918710815922,Jaipur,North,2024-08-11,Consumer
+C0141,Ishaan,Reddy,ishaan.reddy141@gmail.com,+917905584866,Delhi,North,2024-09-05,Consumer
+C0142,Diya,Mukherjee,diya.mukherjee142@yahoo.com,12345,Chandigarh,North,2025-06-01,Consumer
+C0143,Saanvi,Nair,saanvi.nair143@outlook.com,+916730074215,Mumbai,West,2023-06-11,Small Business
+C0144,Reyansh,Khan,reyansh.khan144@example.in,+919920570781,Hyderabad,South,2023-10-21,Consumer
+C0145,Advik,Chatterjee,advik.chatterjee145@example.in,+917096619850,Patna,East,2023-01-20,Corporate
+C0146,Ira,Chatterjee,not-an-email,+917897214963,Chennai,South,2024-09-04,Small Business
+C0147,Myra,Mehta,myra.mehta147@example.in,+919630552730,Bhubaneswar,East,2024-02-12,Corporate
+C0148,Kiara,Das,kiara.das148@example.in,+918456389272,Chennai,south ,2024-08-28,Small Business
+C0149,Ira,Sharma,ira.sharma149@yahoo.com,+916034780500,Ahmedabad,West,2023-04-11,Small Business
+C0150,Kiara,Joshi,kiara.joshi150@outlook.com,+918607324296,Bhubaneswar,East,2024-03-24,Small Business
+C0151,Rohan,Khan,rohan.khan151@outlook.com,+918698305085,Kolkata,East,2023-03-22,Corporate
+C0152,Advik,Sharma,advik.sharma152@outlook.com,+916387119894,Bhubaneswar,East,2024-10-31,Small Business
+C0153, MYRA ,Iyer,myra.iyer153@outlook.com,+919378046814,Hyderabad,South,2025-01-19,Small Business
+C0154,Dev,Bose,dev.bose154@outlook.com,+917103678092,Bhubaneswar,East,2024-08-27,Small Business
+C0155,Vivaan,Rao,vivaan.rao155@example.in,12345,Delhi,North,2024-04-07,Small Business
+C0156,Reyansh,Joshi,,+919395953188,Bhubaneswar,East,2023-01-29,Corporate
+C0157,Tara,Das,tara.das157@yahoo.com,+918889775885,Ahmedabad,West,2024-06-20,Small Business
+C0158, REYANSH ,Joshi,not-an-email,+918898400928,Kolkata,East,2025-08-23,Consumer
+C0159,Riya,Bose,riya.bose159@outlook.com,+918781645815,Kolkata,East,2025-08-08,Small Business
+C0160,Ira,Chatterjee,ira.chatterjee160@gmail.com,+916600337712,Mumbai,West,2023-03-18,Corporate
+C0161,Kiara,Das,kiara.das161@outlook.com,+919810749722,Jaipur,North,2023-10-05,Corporate
+C0162,Advik,Mukherjee,advik.mukherjee162@outlook.com,+919802823261,Pune,West,2023-07-22,Corporate
+C0163,Riya,Reddy,riya.reddy163@gmail.com,+918964732879,Bhubaneswar,East,2024-03-20,Corporate
+C0164,Advik,Patel,advik.patel164@gmail.com,+918944974316,Bhubaneswar,East,2025-01-04,Consumer
+C0165,Reyansh,Singh,reyansh.singh165@gmail.com,+919642274789,Chennai,South,2023-07-07,Small Business
+C0166,Rohan,Chatterjee,rohan.chatterjee166@gmail.com,+919379257051,Chandigarh,North,2024-05-13,Consumer
+C0167, NEIL ,Patel,neil.patel167@outlook.com,+918518496186,Delhi,North,2024-04-22,Corporate
+C0168,Kabir,Rao,kabir.rao168@yahoo.com,+919686826237,Delhi,North,2023-09-24,Small Business
+C0169,Arjun,Rao,arjun.rao169@gmail.com,+918839220941,Bengaluru,South,2023-09-27,Consumer
+C0170,Aditi,Rao,aditi.rao170@yahoo.com,+916067779246,Bengaluru,South,2024-06-27,Consumer
+C0171,Kabir,Mehta,kabir.mehta171@gmail.com,+919202607993,Mumbai,West,2025-09-02,Corporate
+C0172,Aditi,Nair,aditi.nair172@example.in,+918163970710,Delhi,North,2023-03-30,Small Business
+C0173,Dev,Singh,dev.singh173@gmail.com,+916261243105,Pune,West,2025-04-02,Corporate
+C0174,Ananya,Gupta,ananya.gupta174@gmail.com,+919862321353,Mumbai,West,2024-10-21,Small Business
+C0175,Kabir,Das,kabir.das175@yahoo.com,+918681423225,Hyderabad,South,2024-10-27,Corporate
+C0176, RIYA ,Nair,riya.nair176@example.in,+918171325343,Patna,east ,2025-05-31,Consumer
+C0177,Ananya,Joshi,ananya.joshi177@example.in,+917939413575,Bengaluru,South,2025-04-27,Corporate
+C0178,Advik,Reddy,advik.reddy178@gmail.com,+917342384949,Pune,West,2024-10-02,Small Business
+C0179,Arjun,Mukherjee,arjun.mukherjee179@example.in,+916288335378,Bengaluru,South,2023-06-24,Consumer
+C0180,Myra,Das,myra.das180@outlook.com,+918389594115,Kolkata,East,2024-11-06,Small Business
+C0181,Ananya,Reddy,not-an-email,+919728427375,Patna,East,2023-04-16,Corporate
+C0182,Riya,Singh,riya.singh182@gmail.com,+918482141132,Patna,East,2024-03-11,Consumer
+C0183,Kiara,Patel,kiara.patel183@yahoo.com,+919630851168,Jaipur,North,2025-01-22,Consumer
+C0184,Arjun,Khan,arjun.khan184@example.in,+919629913789,Hyderabad,South,2023-02-23,Small Business
+C0185,Arjun,Sharma,arjun.sharma185@yahoo.com,+919018068234,Chennai,South,2024-11-26,Corporate
+C0186,Aarav,Iyer,aarav.iyer186@example.in,+916298867122,Bengaluru,South,2023-03-04,Consumer
+C0187,Dev,Patel,dev.patel187@example.in,+917948393831,Pune,West,2023-11-19,Corporate
+C0188,Ira,Mehta,ira.mehta188@gmail.com,+919793925798,Kolkata,East,2023-11-15,Consumer
+C0189,Riya,Sharma,riya.sharma189@yahoo.com,+917903155722,Jaipur,North,2025-05-18,Corporate
+C0190,Riya,Gupta,riya.gupta190@yahoo.com,+916925861658,Ahmedabad,West,2023-08-22,Corporate
+C0191,Myra,Das,myra.das191@example.in,+918263164755,Patna,East,2024-09-23,Consumer
+C0192,Saanvi,Reddy,saanvi.reddy192@gmail.com,+916877990647,Chandigarh,North,2024-03-08,Consumer
+C0193,Arjun,Singh,arjun.singh193@gmail.com,+916033199694,Bhubaneswar,East,2025-05-31,Consumer
+C0194,Kabir,Reddy,kabir.reddy194@yahoo.com,+916309561891,Chennai,South,2023-03-28,Corporate
+C0195,Aarav,Gupta,aarav.gupta195@yahoo.com,+918472866768,Chandigarh,North,2025-04-08,Small Business
+C0196,Myra,Singh,myra.singh196@example.in,+916089578218,Chandigarh,North,2023-12-18,Small Business
+C0197,Advik,Joshi,advik.joshi197@gmail.com,+917875662813,Kolkata,East,2024-05-13,Corporate
+C0198,Neil,Reddy,neil.reddy198@example.in,+919738873895,Chandigarh,North,2024-11-26,Consumer
+C0199,Vivaan,Rao,vivaan.rao199@gmail.com,+918192509020,Hyderabad,South,2023-08-22,Small Business
+C0200,Dev,Patel,dev.patel200@yahoo.com,+919124069454,Patna,East,2023-10-30,Consumer
+C0201,Ananya,Iyer,ananya.iyer201@outlook.com,+916745172634,Patna,East,2023-11-10,Small Business
+C0202,Ishaan,Iyer,ishaan.iyer202@example.in,+919240320145,Ahmedabad,West,2025-07-08,Small Business
+C0203,Neil,Chatterjee,,+916648357091,Bhubaneswar,East,2023-05-20,Corporate
+C0204,Advik,Chatterjee,advik.chatterjee204@yahoo.com,+918540128512,Kolkata,East,2024-12-21,Small Business
+C0205,Ishaan,Singh,ishaan.singh205@example.in,+916161521910,Mumbai,west ,2025-01-25,Corporate
+C0206,Ishaan,Chatterjee,ishaan.chatterjee206@example.in,+917987331439,Jaipur,North,2023-03-26,Corporate
+C0207,Neil,Chatterjee,neil.chatterjee207@yahoo.com,+918598480273,Chennai,South,2025-10-23,Consumer
+C0208,Diya,Gupta,not-an-email,+919067961943,Delhi,North,2025-10-30,Small Business
+C0209,Meera,Sharma,meera.sharma209@example.in,+917887302225,Hyderabad,South,2023-11-22,Corporate
+C0210,Aditi,Bose,aditi.bose210@example.in,+917755651176,Bhubaneswar,East,2023-04-18,Small Business
+C0211,Vivaan,Das,,12345,Patna,East,2025-03-02,Corporate
+C0212,Arjun,Mehta,arjun.mehta212@yahoo.com,+916350048353,Hyderabad,South,2023-10-17,Corporate
+C0213,Ira,Chatterjee,ira.chatterjee213@outlook.com,+918555682594,Ahmedabad,West,2023-06-23,Corporate
+C0214,Tara,Reddy,tara.reddy214@outlook.com,+918878128023,Patna,East,2023-07-11,Small Business
+C0215,Myra,Nair,myra.nair215@gmail.com,+917557345129,Bhubaneswar,East,2024-01-05,Consumer
+C0216,Vivaan,Rao,vivaan.rao216@outlook.com,+916972994972,Mumbai,West,2023-11-14,Consumer
+C0217,Ira,Joshi,,+918842964443,Chandigarh,North,2023-09-26,Small Business
+C0218,Reyansh,Iyer,reyansh.iyer218@outlook.com,+919570599829,Hyderabad,South,2023-12-06,Small Business
+C0219,Advik,Sharma,advik.sharma219@yahoo.com,+918904956613,Ahmedabad,West,2024-05-01,Corporate
+C0220,Riya,Singh,riya.singh220@outlook.com,+918293560436,Mumbai,West,2024-09-25,Corporate
+C0221,Rohan,Mukherjee,rohan.mukherjee221@example.in,+919304713421,Pune,West,2025-02-21,Small Business
+C0222,Dev,Reddy,dev.reddy222@outlook.com,+919441382168,Hyderabad,South,2023-10-11,Corporate
+C0223, DIYA ,Chatterjee,diya.chatterjee223@yahoo.com,+918381734362,Mumbai,West,2023-09-13,Corporate
+C0224,Ishaan,Rao,ishaan.rao224@yahoo.com,+917929811336,Hyderabad,South,2023-10-29,Corporate
+C0225,Ishaan,Bose,,+919799455941,Chennai,South,2023-02-24,Corporate
+C0226,Diya,Reddy,diya.reddy226@outlook.com,+917658570832,Kolkata,East,2025-02-06,Consumer
+C0227,Aarav,Mukherjee,aarav.mukherjee227@yahoo.com,+919398953973,Delhi,North,2023-10-09,Consumer
+C0228, IRA ,Bose,ira.bose228@outlook.com,+919259197927,Ahmedabad,West,2025-08-18,Corporate
+C0229,Riya,Sharma,riya.sharma229@gmail.com,+917099184899,Delhi,North,2023-11-03,Small Business
+C0230,Riya,Nair,riya.nair230@gmail.com,+919333636070,Pune,West,2024-05-01,Corporate
+C0231,Ananya,Sharma,ananya.sharma231@example.in,+918744276785,Hyderabad,South,2025-07-25,Consumer
+C0232,Ananya,Joshi,ananya.joshi232@gmail.com,+918714225802,Ahmedabad,West,2024-05-10,Small Business
+C0233,Kabir,Singh,kabir.singh233@gmail.com,+918640587058,Pune,West,2024-05-07,Small Business
+C0234,Myra,Iyer,myra.iyer234@yahoo.com,+916290680473,Jaipur,North,2025-11-05,Small Business
+C0235,Tara,Sharma,not-an-email,+916186978937,Ahmedabad,west ,2025-03-03,Corporate
+C0236,Arjun,Mehta,arjun.mehta236@yahoo.com,+919386667704,Delhi,North,2024-12-07,Consumer
+C0237,Ananya,Rao,ananya.rao237@outlook.com,+916190420322,Bhubaneswar,east ,2024-11-24,Small Business
+C0238,Meera,Joshi,meera.joshi238@example.in,+918713284816,Mumbai,West,2023-10-04,Consumer
+C0239,Advik,Sharma,advik.sharma239@outlook.com,+916188146518,Kolkata,East,2023-03-27,Corporate
+C0240,Ira,Nair,ira.nair240@example.in,+917087974350,Mumbai,West,2024-01-27,Corporate
+C0241,Aditi,Joshi,aditi.joshi241@yahoo.com,+917173456409,Delhi,North,2025-01-23,Corporate
+C0242,Reyansh,Mehta,reyansh.mehta242@example.in,+917456151216,Mumbai,West,2025-10-13,Small Business
+C0243,Kiara,Mukherjee,kiara.mukherjee243@gmail.com,+919122790501,Bhubaneswar,East,2023-06-11,Corporate
+C0244, RIYA ,Joshi,riya.joshi244@yahoo.com,+917379592595,Bengaluru,South,2023-06-13,Corporate
+C0245,Ira,Singh,ira.singh245@example.in,+916715733827,Ahmedabad,West,2025-06-28,Corporate
+C0246,Advik,Sharma,advik.sharma246@example.in,+917179206294,Patna,East,2023-04-28,Consumer
+C0247,Reyansh,Mukherjee,reyansh.mukherjee247@gmail.com,+916613233132,Hyderabad,South,2025-06-16,Consumer
+C0248,Kabir,Das,kabir.das248@yahoo.com,+917555424924,Chennai,South,2023-03-08,Small Business
+C0249,Kabir,Chatterjee,,+917597785308,Pune,West,2023-06-07,Small Business
+C0250,Kabir,Nair,kabir.nair250@example.in,+917350275186,Patna,East,2024-07-24,Consumer
+C0251,Ananya,Sharma,ananya.sharma251@example.in,+918223699008,Chennai,South,2023-08-30,Corporate
+C0252,Arjun,Mehta,arjun.mehta252@outlook.com,+918627992499,Pune,West,2025-10-02,Consumer
+C0253,Ananya,Iyer,ananya.iyer253@example.in,+916741553420,Jaipur,North,2025-06-30,Consumer
+C0254,Vivaan,Chatterjee,vivaan.chatterjee254@gmail.com,+918362219754,Patna,East,2024-08-17,Corporate
+C0255,Meera,Mehta,not-an-email,+918185089287,Bengaluru,South,2023-09-06,Consumer
+C0256,Kabir,Patel,kabir.patel256@gmail.com,+917550038771,Ahmedabad,West,2025-01-25,Corporate
+C0257,Tara,Iyer,tara.iyer257@gmail.com,+917328393535,Chandigarh,North,2025-09-07,Small Business
+C0258,Myra,Rao,myra.rao258@gmail.com,+916538274418,Pune,West,2023-06-01,Corporate
+C0259,Advik,Chatterjee,advik.chatterjee259@outlook.com,12345,Patna,East,2024-01-08,Consumer
+C0260, MYRA ,Nair,myra.nair260@gmail.com,+918225231724,Delhi,North,2024-09-14,Consumer
+C0261,Meera,Mukherjee,meera.mukherjee261@yahoo.com,12345,Chennai,South,2023-06-11,Corporate
+C0262,Rohan,Chatterjee,rohan.chatterjee262@outlook.com,+918684450592,Bhubaneswar,East,2023-07-11,Small Business
+C0263,Meera,Khan,meera.khan263@outlook.com,+918829236141,Hyderabad,South,2024-11-22,Small Business
+C0264,Diya,Joshi,diya.joshi264@gmail.com,+916195256953,Jaipur,North,2024-06-26,Small Business
+C0265,Rohan,Rao,rohan.rao265@gmail.com,+918139057162,Ahmedabad,West,2024-08-16,Small Business
+C0266,Ira,Gupta,ira.gupta266@example.in,+917277468755,Chennai,south ,2023-05-30,Small Business
+C0267,Diya,Iyer,diya.iyer267@example.in,+918079842771,Pune,West,2024-02-22,Corporate
+C0268,Riya,Iyer,riya.iyer268@yahoo.com,+919153363918,Bhubaneswar,East,2025-03-27,Consumer
+C0269,Aditi,Nair,aditi.nair269@yahoo.com,+917038256217,Chandigarh,North,2023-09-08,Corporate
+C0270,Advik,Patel,advik.patel270@gmail.com,+916217348079,Chennai,South,2025-02-25,Small Business
+C0271,Myra,Patel,myra.patel271@yahoo.com,+918481146933,Hyderabad,South,2024-10-02,Consumer
+C0272,Meera,Gupta,meera.gupta272@example.in,+919775601223,Pune,West,2025-10-15,Consumer
+C0273,Ishaan,Reddy,ishaan.reddy273@outlook.com,+916924038246,Ahmedabad,West,2024-12-23,Consumer
+C0274,Diya,Singh,diya.singh274@example.in,+917227279967,Ahmedabad,West,2023-01-17,Consumer
+C0275,Myra,Iyer,myra.iyer275@yahoo.com,+919280739820,Bhubaneswar,east ,2025-01-19,Consumer
+C0276,Reyansh,Sharma,reyansh.sharma276@yahoo.com,+918376074389,Chennai,South,2023-05-31,Corporate
+C0277,Dev,Gupta,dev.gupta277@gmail.com,+916552605034,Kolkata,East,2025-03-17,Corporate
+C0278,Vivaan,Nair,vivaan.nair278@outlook.com,+916854947088,Patna,East,2025-11-08,Corporate
+C0279,Dev,Sharma,dev.sharma279@gmail.com,+916588566728,Jaipur,North,2024-11-13,Corporate
+C0280,Dev,Gupta,dev.gupta280@outlook.com,+917408602588,Hyderabad,South,2024-10-14,Consumer
+C0281,Reyansh,Khan,reyansh.khan281@yahoo.com,+918178901271,Patna,East,2025-09-30,Small Business
+C0282,Neil,Singh,neil.singh282@gmail.com,+917582084743,Pune,West,2023-08-13,Corporate
+C0283,Neil,Singh,neil.singh283@example.in,+917140444523,Jaipur,North,2024-04-11,Small Business
+C0284,Diya,Khan,not-an-email,+918251560728,Ahmedabad,West,2025-02-17,Consumer
+C0285,Saanvi,Sharma,saanvi.sharma285@outlook.com,+916081335390,Chandigarh,North,2024-10-04,Corporate
+C0286,Kabir,Reddy,kabir.reddy286@example.in,+918155298355,Hyderabad,South,2025-08-23,Small Business
+C0287,Diya,Mehta,not-an-email,+918408990341,Chennai,South,2025-09-06,Small Business
+C0288,Reyansh,Mukherjee,,+919917543432,Hyderabad,South,2024-12-02,Small Business
+C0289,Aditi,Chatterjee,aditi.chatterjee289@example.in,+916825768309,Kolkata,East,2024-07-25,Small Business
+C0290, IRA ,Patel,ira.patel290@yahoo.com,+919027526473,Kolkata,East,2025-09-28,Corporate
+C0291,Kiara,Mukherjee,kiara.mukherjee291@yahoo.com,+916523445293,Patna,East,2025-02-16,Corporate
+C0292,Aditi,Rao,aditi.rao292@yahoo.com,+916180674181,Chennai,South,2023-06-11,Corporate
+C0293,Advik,Chatterjee,not-an-email,+916919066362,Kolkata,East,2024-07-09,Small Business
+C0294,Arjun,Iyer,,+917041349374,Delhi,North,2024-04-07,Small Business
+C0295,Saanvi,Sharma,saanvi.sharma295@example.in,+917418600299,Jaipur,North,2025-08-25,Consumer
+C0296,Kabir,Sharma,kabir.sharma296@example.in,+918804153202,Chennai,South,2025-09-04,Small Business
+C0297, ROHAN ,Rao,rohan.rao297@yahoo.com,+917225849566,Patna,East,2023-05-02,Consumer
+C0298,Neil,Patel,neil.patel298@outlook.com,+917794802316,Delhi,north ,2023-03-16,Corporate
+C0299,Kiara,Iyer,kiara.iyer299@gmail.com,+916039802179,Bhubaneswar,East,2023-08-08,Corporate
+C0300,Ira,Gupta,ira.gupta300@outlook.com,+919655273742,Ahmedabad,West,2025-08-16,Corporate
+C0255,Meera,Mehta,not-an-email,+918185089287,Bengaluru,South,2023-09-06,Consumer
+C0058,Dev,Reddy,dev.reddy58@gmail.com,12345,Bhubaneswar,East,2024-01-01,Small Business
+C0151,Rohan,Khan,rohan.khan151@outlook.com,+918698305085,Kolkata,East,2023-03-22,Corporate
+C0067,Kiara,Rao,kiara.rao67@gmail.com,+917218853328,Hyderabad,South,2024-11-17,Consumer
+C0115, ANANYA ,Nair,ananya.nair115@outlook.com,+919901597465,Chennai,South,2023-10-19,Consumer

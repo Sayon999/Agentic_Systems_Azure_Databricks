@@ -1,0 +1,807 @@
+order_id,customer_id,order_date,order_status,sales_channel,shipping_city,shipping_region
+O00001,C0038,2026-07-08,Returned,Store,Jaipur,North
+O00002,C0201,2026-08-06,Processing,Mobile App,Patna,East
+O00003,C0164,2024-05-17,Delivered,Website,Bhubaneswar,East
+O00004,C0119,2026-04-09,Shipped,Mobile App,Delhi,North
+O00005,C0271,2025-10-03,Shipped,Store,Hyderabad,South
+O00006,C0061,2025-05-03,Delivered,Mobile App,Ahmedabad,West
+O00007,C0005,2026-09-19,Delivered,Store,Bengaluru,South
+O00008,C0279,2026-01-21,Delivered,Website,Jaipur,North
+O00009,C0106,2024-05-01,Delivered,Marketplace,Pune,West
+O00010,C0127,2026-03-15,Delivered,Marketplace,Hyderabad,South
+O00011,C0166,2025-08-03,Delivered,Mobile App,Chandigarh,North
+O00012,C0027,2026-03-22,Shipped,Mobile App,Bengaluru,South
+O00013,C0189,2025-09-04,Delivered,Mobile App,Jaipur,North
+O00014,C0072,2024-09-09,Shipped,Store,Pune,West
+O00015,C0028,2025-05-05,Delivered,Website,Jaipur,North
+O00016,C0008,2025-06-20,Delivered,Website,Delhi,North
+O00017,C0030,2025-05-15,Delivered,Store,Pune,West
+O00018,C0178,2025-06-14,Delivered,Mobile App,Pune,West
+O00019,C0117,2026-11-08,in progress ,Website,Ahmedabad,West
+O00020,C0040,2026-02-02,Delivered,Website,Bengaluru,South
+O00021,C0125,2026-08-08,Delivered,Store,Bhubaneswar,East
+O00022,C0215,2026-10-04,Returned,Mobile App,Bhubaneswar,East
+O00023,C0134,2025-10-07,Returned,Store,Chennai,South
+O00024,C0238,2025-06-26,Cancelled,Website,Mumbai,West
+O00025,C0090,2024-03-04,Returned,Store,Patna,East
+O00026,C0034,2025-02-08,Cancelled,Store,Delhi,North
+O00027,C0196,2026-05-23,Delivered,Mobile App,Chandigarh,North
+O00028,C0103,2025-05-25,Shipped,Website,Kolkata,East
+O00029,C0124,2025-06-29,Delivered,Website,Ahmedabad,West
+O00030,C0278,2025-09-24,Delivered,Website,Patna,East
+O00031,C0166,2024-05-01,Delivered,Mobile App,Chandigarh,North
+O00032,C0081,2026-06-13,Processing,Store,Ahmedabad,West
+O00033,C0114,2024-08-01,Returned,Mobile App,Hyderabad,South
+O00034,C0225,2026-05-09,Returned,Store,Chennai,South
+O00035,C0085,2026-06-08,Delivered,Website,Jaipur,North
+O00036,C0246,2025-02-12,Delivered,Mobile App,Patna,East
+O00037,C0229,2024-04-01,Delivered,Store,Delhi,North
+O00038,C0154,2024-06-10,Delivered,Website,Bhubaneswar,East
+O00039,C0035,2024-06-27,Delivered,Store,Bengaluru,South
+O00040,C0293,2026-08-26,Delivered,Marketplace,Kolkata,East
+O00041,C9999,2025-01-19,Delivered,Store,Bengaluru,South
+O00042,C0238,2026-10-31,Delivered,Website,Mumbai,West
+O00043,C0146,2024-02-26,Delivered,Mobile App,Chennai,South
+O00044,C0141,2026-05-17,Cancelled,Marketplace,Delhi,North
+O00045,C0142,2025-06-18,Shipped,Marketplace,Chandigarh,North
+O00046,C0199,2024-03-13,Shipped,Mobile App,Hyderabad,South
+O00047,C0114,2025-12-28,Delivered,Marketplace,Hyderabad,South
+O00048,C0210,2026-07-26,Delivered,Mobile App,Bhubaneswar,East
+O00049,C0046,2024-09-22,Shipped,Store,Bengaluru,South
+O00050,C0024,2025-09-02,Returned,Store,Ahmedabad,West
+O00051,C0274,2024-04-09,Shipped,Website,Ahmedabad,West
+O00052,C0005,2025-09-08,Delivered,Website,Bengaluru,South
+O00053,C0107,2026-09-11,Delivered,Website,Mumbai,West
+O00054,C0234,2025-08-29,Delivered,Website,Jaipur,North
+O00055,C0088,2025-11-04,Delivered,Store,Delhi,North
+O00056,C0248,2026-06-16,Delivered,Store,Chennai,South
+O00057,C0222,2025-05-24,Delivered,Store,Hyderabad,South
+O00058,C0207,2025-04-26,Delivered,Store,Chennai,South
+O00059,C0170,2026-08-26,Shipped,Marketplace,Bengaluru,South
+O00060,C0202,2025-03-17,Delivered,Mobile App,Ahmedabad,West
+O00061,C0297,2024-12-21,Processing,Mobile App,Patna,East
+O00062,C0069,2024-10-09,Delivered,Marketplace,Pune,West
+O00063,C0007,2024-08-06,in progress ,Mobile App,Pune,West
+O00064,C0184,2026-07-15,Delivered,Mobile App,Hyderabad,South
+O00065,C0091,2024-06-01,Delivered,Mobile App,Patna,East
+O00066,C0080,2024-03-22,Delivered,Marketplace,Ahmedabad,West
+O00067,C0267,2024-05-19,Processing,Mobile App,Pune,West
+O00068,C0196,2024-08-20,Delivered,Marketplace,Chandigarh,North
+O00069,C0086,2024-01-16,Shipped,Mobile App,Delhi,North
+O00070,C0129,2024-05-24,Delivered,Mobile App,Bhubaneswar,East
+O00071,C0155,2024-06-26,Delivered,Store,Delhi,North
+O00072,C0109,2026-04-25,Cancelled,Mobile App,Ahmedabad,West
+O00073,C0035,2025-05-28,Delivered,Store,Bengaluru,South
+O00074,C0003,2025-10-03,Delivered,Mobile App,Jaipur,North
+O00075,C0298,2026-04-09,Processing,Mobile App,Delhi,North
+O00076,C0238,2026-10-23,Delivered,Store,Mumbai,West
+O00077,C0120,2024-03-28,Shipped,Marketplace,Ahmedabad,West
+O00078,C0181,2025-12-07,Delivered,Store,Patna,East
+O00079,C0118,2026-04-29,Processing,Website,Chandigarh,North
+O00080,C0111,2026-07-08,Shipped,Store,Hyderabad,South
+O00081,C0091,2026-09-01,Cancelled,Website,Patna,East
+O00082,C0190,2024-03-29,Shipped,Store,Ahmedabad,West
+O00083,C0003,2024-01-15,Delivered,Website,Jaipur,North
+O00084,C0142,2026-03-24,Processing,Store,Chandigarh,North
+O00085,C0200,2024-01-11,Processing,Mobile App,Patna,East
+O00086,C0185,2025-05-04,Shipped,Mobile App,Chennai,South
+O00087,C0287,2025-12-13,Delivered,Marketplace,Chennai,South
+O00088,C0276,2025-05-27,Shipped,Store,Chennai,South
+O00089,C0048,2026-03-28,Shipped,Marketplace,Chandigarh,North
+O00090,C0121,2025-05-10,Cancelled,Mobile App,Pune,West
+O00091,C0247,2026-01-30,Shipped,Store,Hyderabad,South
+O00092,C0062,2026-07-31,Delivered,Website,Kolkata,East
+O00093,C0176,2026-01-19,Delivered,Store,Patna,East
+O00094,C0101,2024-10-25,Processing,Mobile App,Kolkata,East
+O00095,C0185,2025-06-11,Delivered,Store,Chennai,South
+O00096,C0229,2024-06-09,Delivered,Marketplace,Delhi,North
+O00097,C0086,2025-01-11,Cancelled,Mobile App,Delhi,North
+O00098,C0054,2025-06-21,Shipped,Website,Chennai,South
+O00099,C0269,2025-09-26,Cancelled,Store,Chandigarh,North
+O00100,C0241,2024-01-18,Shipped,Store,Delhi,North
+O00101,C0217,2025-05-05,Delivered,Marketplace,Chandigarh,North
+O00102,C0225,2024-01-17,Delivered,Mobile App,Chennai,South
+O00103,C0029,2025-06-29,Processing,Website,Chennai,South
+O00104,C0022,2024-09-07,Delivered,Marketplace,Chandigarh,North
+O00105,C0298,2026-08-31,Shipped,Mobile App,Delhi,North
+O00106,C0225,2025-01-30,Delivered,Store,Chennai,South
+O00107,C0152,2025-06-23,Delivered,Store,Bhubaneswar,East
+O00108,C0269,2026-10-15,Processing,Mobile App,Chandigarh,North
+O00109,C0026,2026-01-20,Delivered,Website,Delhi,North
+O00110,C0271,2024-03-24,Processing,Marketplace,Hyderabad,South
+O00111,C0055,2026-01-03,Shipped,Store,Delhi,North
+O00112,C0282,2025-10-26,Cancelled,Store,Pune,West
+O00113,C0049,2024-03-18,Delivered,Mobile App,Hyderabad,South
+O00114,C0250,2024-07-14,Shipped,Marketplace,Patna,East
+O00115,C0196,2024-04-20,Delivered,Website,Chandigarh,North
+O00116,C0043,2026-09-01,Delivered,Website,Delhi,North
+O00117,C0098,2025-10-18,Delivered,Website,Hyderabad,South
+O00118,C0057,2025-09-16,Delivered,Website,Kolkata,East
+O00119,C0239,2024-01-18,Delivered,Marketplace,Kolkata,East
+O00120,C0127,2025-09-16,Delivered,Store,Hyderabad,South
+O00121,C0078,2025-11-30,Cancelled,Mobile App,Delhi,North
+O00122,C0278,2024-09-26,Delivered,Mobile App,Patna,East
+O00123,C0016,2025-10-14,Cancelled,Store,Jaipur,North
+O00124,C0184,2024-06-11,Shipped,Store,Hyderabad,South
+O00125,C0105,2024-05-15,Delivered,Store,Bhubaneswar,East
+O00126,C0098,2025-08-19,Delivered,Marketplace,Hyderabad,South
+O00127,C0092,2026-07-18,Shipped,Mobile App,Pune,West
+O00128,C0092,2024-04-15,Delivered,Marketplace,Pune,West
+O00129,C0004,2025-05-16,Cancelled,Marketplace,Kolkata,East
+O00130,C0026,2024-08-11,Delivered,Mobile App,Delhi,North
+O00131,C0242,2024-10-02,Delivered,Marketplace,Mumbai,West
+O00132,C0289,2026-10-13,Delivered,Store,Kolkata,East
+O00133,C0154,2026-11-03,Delivered,Website,Bhubaneswar,East
+O00134,C0019,2024-10-05,Delivered,Store,Bhubaneswar,East
+O00135,C0274,2024-12-05,Delivered,Store,Ahmedabad,West
+O00136,C0058,2026-02-05,Processing,Mobile App,Bhubaneswar,East
+O00137,C0051,2024-09-28,Delivered,Website,Kolkata,East
+O00138,C0141,2024-08-22,Delivered,Website,Delhi,North
+O00139,C0242,2024-04-13,Delivered,Website,Mumbai,West
+O00140,C0239,2024-09-26,Delivered,Store,Kolkata,East
+O00141,C0201,2025-01-10,Shipped,Marketplace,Patna,East
+O00142,C0155,2026-08-02,Delivered,Store,Delhi,North
+O00143,C9999,2026-09-23,Delivered,Store,Bengaluru,South
+O00144,C0077,2026-07-16,Delivered,Store,Mumbai,West
+O00145,C0145,2024-03-04,Delivered,Store,Patna,East
+O00146,C0009,2024-10-21,Processing,Store,Chandigarh,North
+O00147,C0280,2026-01-21,Delivered,Website,Hyderabad,South
+O00148,C0274,2024-01-23,Delivered,Store,Ahmedabad,West
+O00149,C0249,2024-06-17,Delivered,Website,Pune,West
+O00150,C0079,2026-10-12,Processing,Store,Mumbai,West
+O00151,C0148,2026-07-08,Delivered,Marketplace,Chennai,South
+O00152,C0237,2025-05-10,Processing,Mobile App,Bhubaneswar,East
+O00153,C0030,2025-03-20,Returned,Website,Pune,West
+O00154,C0142,2026-05-24,Shipped,Marketplace,Chandigarh,North
+O00155,C0277,2026-06-02,Delivered,Website,Kolkata,East
+O00156,C0197,2026-09-14,Delivered,Marketplace,Kolkata,East
+O00157,C0200,2024-08-06,Shipped,Marketplace,Patna,East
+O00158,C0109,2026-07-27,Returned,Mobile App,Ahmedabad,West
+O00159,C0088,2024-05-10,Processing,Website,Delhi,North
+O00160,C0024,2024-12-21,Delivered,Website,Ahmedabad,West
+O00161,C0244,2024-09-16,Delivered,Marketplace,Bengaluru,South
+O00162,C0028,2025-01-31,Delivered,Mobile App,Jaipur,North
+O00163,C0297,2025-10-29,Delivered,Marketplace,Patna,East
+O00164,C0092,2026-03-04,Delivered,Store,Pune,West
+O00165,C0088,2025-04-15,Delivered,Store,Delhi,North
+O00166,C0023,2024-03-23,Returned,Website,Chandigarh,North
+O00167,C0238,2024-10-10,Cancelled,Store,Mumbai,West
+O00168,C0278,2025-02-28,Processing,Website,Patna,East
+O00169,C0123,2024-08-20,Shipped,Mobile App,Chandigarh,North
+O00170,C0232,2026-01-23,Processing,Website,Ahmedabad,West
+O00171,C0214,2024-09-27,Delivered,Store,Patna,East
+O00172,C0025,2024-10-30,Delivered,Store,Hyderabad,South
+O00173,C0134,2026-01-27,Delivered,Website,Chennai,South
+O00174,C0149,2024-10-28,Processing,Store,Ahmedabad,West
+O00175,C0012,2024-06-20,Delivered,Store,Kolkata,East
+O00176,C0190,2026-03-01,Delivered,Marketplace,Ahmedabad,West
+O00177,C0244,2025-11-17,Delivered,Store,Bengaluru,South
+O00178,C0149,2026-10-01,Delivered,Marketplace,Ahmedabad,West
+O00179,C0253,2024-05-16,Shipped,Marketplace,Jaipur,North
+O00180,C0183,2024-04-09,Delivered,Website,Jaipur,North
+O00181,C0266,2025-07-30,Delivered,Store,Chennai,South
+O00182,C0156,2024-02-28,Processing,Website,Bhubaneswar,East
+O00183,C0101,2024-08-08,Delivered,Website,Kolkata,East
+O00184,C0297,2024-01-29,in progress ,Mobile App,Patna,East
+O00185,C0064,2026-08-12,Delivered,Mobile App,Ahmedabad,West
+O00186,C0007,2026-10-03,Shipped,Store,Pune,West
+O00187,C0244,2026-04-08,Returned,Marketplace,Bengaluru,South
+O00188,C0168,2024-11-08,Delivered,Website,Delhi,North
+O00189,C0017,2026-05-31,Cancelled,Website,Jaipur,North
+O00190,C0288,2024-11-16,Delivered,Store,Hyderabad,South
+O00191,C0177,2026-01-01,Delivered,Website,Bengaluru,South
+O00192,C0137,2024-02-11,Shipped,Website,Hyderabad,South
+O00193,C0039,2025-03-14,Delivered,Website,Bengaluru,South
+O00194,C0213,2026-04-03,Delivered,Store,Ahmedabad,West
+O00195,C0237,2024-10-29,Delivered,Marketplace,Bhubaneswar,East
+O00196,C0082,2025-07-12,Delivered,Marketplace,Chandigarh,North
+O00197,C0268,2025-05-30,Delivered,Website,Bhubaneswar,East
+O00198,C0210,2025-06-04,Cancelled,Website,Bhubaneswar,East
+O00199,C0159,2026-01-13,Cancelled,Website,Kolkata,East
+O00200,C0209,2024-03-10,Delivered,Website,Hyderabad,South
+O00201,C0157,2025-10-04,Delivered,Website,Ahmedabad,West
+O00202,C0213,2026-01-22,Delivered,Store,Ahmedabad,West
+O00203,C0046,2026-01-23,Delivered,Website,Bengaluru,South
+O00204,C0254,2026-02-21,Delivered,Mobile App,Patna,East
+O00205,C0006,2026-08-18,Delivered,Marketplace,Kolkata,East
+O00206,C0287,2024-03-25,Shipped,Marketplace,Chennai,South
+O00207,C0144,2026-01-08,Returned,Marketplace,Hyderabad,South
+O00208,C0254,2024-03-24,Delivered,Store,Patna,East
+O00209,C0169,2024-02-23,Delivered,Website,Bengaluru,South
+O00210,C0166,2024-04-23,Processing,Store,Chandigarh,North
+O00211,C0062,2025-09-03,Delivered,Store,Kolkata,East
+O00212,C0021,2025-11-30,Returned,Mobile App,Bengaluru,South
+O00213,C0263,2024-08-08,Delivered,Store,Hyderabad,South
+O00214,C0024,2024-06-19,Delivered,Marketplace,Ahmedabad,West
+O00215,C0007,2024-12-17,Shipped,Store,Pune,West
+O00216,C0155,2026-08-07,Delivered,Store,Delhi,North
+O00217,C0151,2026-03-13,Delivered,Website,Kolkata,East
+O00218,C0263,2026-09-26,Delivered,Website,Hyderabad,South
+O00219,C0083,2025-08-12,Processing,Store,Kolkata,East
+O00220,C0045,2026-09-15,Delivered,Mobile App,Patna,East
+O00221,C0258,2024-03-06,Processing,Marketplace,Pune,West
+O00222,C0086,2024-08-29,Cancelled,Marketplace,Delhi,North
+O00223,C0213,2024-01-14,Delivered,Store,Ahmedabad,West
+O00224,C0006,2024-05-22,Delivered,Marketplace,Kolkata,East
+O00225,C0279,2026-06-24,Shipped,Store,Jaipur,North
+O00226,C0012,2024-02-27,Cancelled,Marketplace,Kolkata,East
+O00227,C0153,2024-01-11,Delivered,Mobile App,Hyderabad,South
+O00228,C0076,2026-05-21,Processing,Website,Mumbai,West
+O00229,C0300,2026-10-18,Shipped,Store,Ahmedabad,West
+O00230,C0293,2025-08-16,Delivered,Mobile App,Kolkata,East
+O00231,C0157,2025-08-03,Delivered,Store,Ahmedabad,West
+O00232,C0068,2024-10-10,Delivered,Store,Kolkata,East
+O00233,C0278,2024-04-18,Returned,Mobile App,Patna,East
+O00234,C0047,2024-08-22,Returned,Mobile App,Hyderabad,South
+O00235,C0133,2026-02-08,Returned,Website,Ahmedabad,West
+O00236,C0238,2026-04-13,Delivered,Website,Mumbai,West
+O00237,C0001,2026-08-09,Returned,Marketplace,Kolkata,East
+O00238,C0203,2024-09-08,Processing,Marketplace,Bhubaneswar,East
+O00239,C0285,2026-09-28,Processing,Website,Chandigarh,North
+O00240,C0091,2024-01-18,Delivered,Marketplace,Patna,East
+O00241,C0253,2025-03-04,Delivered,Store,Jaipur,North
+O00242,C0066,2025-06-15,Returned,Mobile App,Bhubaneswar,East
+O00243,C0265,2024-03-30,Cancelled,Mobile App,Ahmedabad,West
+O00244,C0039,2025-05-26,Delivered,Marketplace,Bengaluru,South
+O00245,C0229,2024-09-12,Delivered,Website,Delhi,North
+O00246,C0034,2024-07-27,Shipped,Website,Delhi,North
+O00247,C0007,2024-05-18,Shipped,Mobile App,Pune,West
+O00248,C0299,2024-10-25,Delivered,Marketplace,Bhubaneswar,East
+O00249,C0170,2025-11-18,Shipped,Store,Bengaluru,South
+O00250,C0095,2024-01-14,Delivered,Website,Mumbai,West
+O00251,C0091,2025-06-20,Cancelled,Website,Patna,East
+O00252,C0074,2024-09-24,Processing,Mobile App,Pune,West
+O00253,C0034,2024-12-08,Delivered,Marketplace,Delhi,North
+O00254,C0131,2024-06-22,Delivered,Website,Chandigarh,North
+O00255,C0257,2026-11-16,Delivered,Website,Chandigarh,North
+O00256,C0178,2026-04-07,Returned,Website,Pune,West
+O00257,C0296,2024-09-19,Delivered,Website,Chennai,South
+O00258,C0156,2024-07-09,Delivered,Mobile App,Bhubaneswar,East
+O00259,C0030,31-31-2025,Delivered,Mobile App,Pune,West
+O00260,C0142,2025-02-17,Delivered,Mobile App,Chandigarh,North
+O00261,C0222,2026-07-26,Delivered,Mobile App,Hyderabad,South
+O00262,C0284,2024-09-05,Returned,Website,Ahmedabad,West
+O00263,C0205,2025-02-02,Delivered,Website,Mumbai,West
+O00264,C0151,2024-09-11,Delivered,Store,Kolkata,East
+O00265,C0158,2026-06-28,Delivered,Website,Kolkata,East
+O00266,C0050,2024-12-09,Processing,Website,Jaipur,North
+O00267,C0035,2025-03-23,Delivered,Store,Bengaluru,South
+O00268,C0247,2024-05-18,Delivered,Store,Hyderabad,South
+O00269,C0228,2025-11-04,Delivered,Marketplace,Ahmedabad,West
+O00270,C0114,2026-02-20,Delivered,Mobile App,Hyderabad,South
+O00271,C0128,2025-09-12,Delivered,Store,Bengaluru,South
+O00272,C0219,2024-06-19,Processing,Marketplace,Ahmedabad,West
+O00273,C0098,2024-01-09,Delivered,Marketplace,Hyderabad,South
+O00274,C0030,2026-02-28,Returned,Mobile App,Pune,West
+O00275,C0042,2025-01-21,Cancelled,Mobile App,Chennai,South
+O00276,C0252,2024-01-04,Delivered,Store,Pune,West
+O00277,C0151,2024-06-24,Delivered,Marketplace,Kolkata,East
+O00278,C0193,2025-06-28,in progress ,Store,Bhubaneswar,East
+O00279,C0272,2025-07-26,Returned,Mobile App,Pune,West
+O00280,C0244,2024-07-24,Processing,Marketplace,Bengaluru,South
+O00281,C0055,2026-06-09,Returned,Website,Delhi,North
+O00282,C0176,2026-02-11,Cancelled,Store,Patna,East
+O00283,C0275,2025-01-23,Cancelled,Store,Bhubaneswar,East
+O00284,C0146,2024-10-25,Processing,Website,Chennai,South
+O00285,C0092,2026-09-25,Processing,Marketplace,Pune,West
+O00286,C0068,2025-10-24,Processing,Website,Kolkata,East
+O00287,C0087,2024-04-25,Delivered,Store,Jaipur,North
+O00288,C0238,2026-02-21,Delivered,Store,Mumbai,West
+O00289,C0167,2024-05-10,Shipped,Mobile App,Delhi,North
+O00290,C0066,2025-02-26,Shipped,Website,Bhubaneswar,East
+O00291,C0276,2026-11-11,Delivered,Website,Chennai,South
+O00292,C0039,2025-06-06,Delivered,Mobile App,Bengaluru,South
+O00293,C0034,2025-11-05,Shipped,Marketplace,Delhi,North
+O00294,C0293,2025-07-31,Delivered,Website,Kolkata,East
+O00295,C0005,2024-11-14,Shipped,Mobile App,Bengaluru,South
+O00296,C0161,2024-07-03,Shipped,Website,Jaipur,North
+O00297,C9999,2024-09-12,Delivered,Mobile App,Jaipur,North
+O00298,C0039,2026-01-21,Processing,Marketplace,Bengaluru,South
+O00299,C0248,2025-08-24,Delivered,Website,Chennai,South
+O00300,C0102,2024-06-22,Delivered,Mobile App,Hyderabad,South
+O00301,C0057,2025-01-23,Delivered,Mobile App,Kolkata,East
+O00302,C0177,2026-10-21,Delivered,Mobile App,Bengaluru,South
+O00303,C0079,2026-11-13,Delivered,Marketplace,Mumbai,West
+O00304,C0062,2024-09-27,Delivered,Marketplace,Kolkata,East
+O00305,C0027,2025-09-15,Delivered,Marketplace,Bengaluru,South
+O00306,C0058,2024-07-17,Shipped,Mobile App,Bhubaneswar,East
+O00307,C0051,2024-06-02,Returned,Marketplace,Kolkata,East
+O00308,C0067,2025-08-16,Delivered,Website,Hyderabad,South
+O00309,C0082,2025-03-22,Shipped,Website,Chandigarh,North
+O00310,C0001,2025-12-12,Shipped,Marketplace,Kolkata,East
+O00311,C0283,2025-02-26,Processing,Mobile App,Jaipur,North
+O00312,C0093,2025-07-31,Delivered,Mobile App,Hyderabad,South
+O00313,C0197,2024-02-12,Delivered,Website,Kolkata,East
+O00314,C0246,2026-06-28,Processing,Marketplace,Patna,East
+O00315,C0058,2026-10-04,Delivered,Website,Bhubaneswar,East
+O00316,C0077,2025-09-09,Shipped,Marketplace,Mumbai,West
+O00317,C0058,2026-05-25,Returned,Marketplace,Bhubaneswar,East
+O00318,C0282,2026-10-15,Delivered,Store,Pune,West
+O00319,C0057,2024-05-02,Cancelled,Marketplace,Kolkata,East
+O00320,C0194,2024-02-23,Shipped,Store,Chennai,South
+O00321,C0241,2026-04-22,Processing,Store,Delhi,North
+O00322,C0233,2025-06-12,Cancelled,Marketplace,Pune,West
+O00323,C0201,2025-01-11,Processing,Website,Patna,East
+O00324,C0006,2025-09-25,Delivered,Mobile App,Kolkata,East
+O00325,C0048,2025-09-24,Delivered,Marketplace,Chandigarh,North
+O00326,C0238,2024-06-10,Cancelled,Website,Mumbai,West
+O00327,C0199,2025-05-04,Delivered,Website,Hyderabad,South
+O00328,C0296,2026-01-14,Delivered,Website,Chennai,South
+O00329,C0188,2026-11-15,Cancelled,Marketplace,Kolkata,East
+O00330,C0115,2026-03-06,Cancelled,Website,Chennai,South
+O00331,C0244,2024-08-22,Delivered,Website,Bengaluru,South
+O00332,C0217,2025-07-06,Delivered,Mobile App,Chandigarh,North
+O00333,C0028,2024-07-08,Cancelled,Store,Jaipur,North
+O00334,C0297,2024-10-23,Delivered,Marketplace,Patna,East
+O00335,C0297,2024-07-18,Delivered,Mobile App,Patna,East
+O00336,C0181,2026-05-22,Delivered,Marketplace,Patna,East
+O00337,C0051,2024-06-28,Processing,Website,Kolkata,East
+O00338,C0109,2025-04-01,Processing,Store,Ahmedabad,West
+O00339,C0213,2025-05-09,Delivered,Store,Ahmedabad,West
+O00340,C0285,2026-03-12,Delivered,Store,Chandigarh,North
+O00341,C0119,2024-07-22,Shipped,Mobile App,Delhi,North
+O00342,C0014,2026-06-14,Delivered,Mobile App,Patna,East
+O00343,C0153,2025-01-31,Delivered,Mobile App,Hyderabad,South
+O00344,C0040,2025-03-06,Shipped,Store,Bengaluru,South
+O00345,C0016,2024-02-17,Delivered,Mobile App,Jaipur,North
+O00346,C0240,2026-10-12,Delivered,Store,Mumbai,West
+O00347,C0140,2025-10-14,Shipped,Store,Jaipur,North
+O00348,C0111,2026-01-31,Delivered,Marketplace,Hyderabad,South
+O00349,C0146,2025-03-10,Delivered,Website,Chennai,South
+O00350,C0197,2025-04-29,Delivered,Marketplace,Kolkata,East
+O00351,C0241,2024-07-13,Processing,Store,Delhi,North
+O00352,C0025,2024-01-22,Delivered,Marketplace,Hyderabad,South
+O00353,C0076,2026-04-26,Shipped,Website,Mumbai,West
+O00354,C0039,2026-10-09,Delivered,Website,Bengaluru,South
+O00355,C0113,2026-01-14,Delivered,Store,Bhubaneswar,East
+O00356,C0236,2025-01-18,Delivered,Store,Delhi,North
+O00357,C0272,2026-10-07,Delivered,Website,Pune,West
+O00358,C0201,2026-03-15,Delivered,Marketplace,Patna,East
+O00359,C0172,2024-02-12,Delivered,Marketplace,Delhi,North
+O00360,C0291,2025-08-18,Processing,Mobile App,Patna,East
+O00361,C0155,2025-11-14,Cancelled,Store,Delhi,North
+O00362,C0016,2025-05-15,Delivered,Store,Jaipur,North
+O00363,C0159,2025-01-25,Delivered,Marketplace,Kolkata,East
+O00364,C0286,2024-11-29,Delivered,Marketplace,Hyderabad,South
+O00365,C0001,2024-04-12,Delivered,Marketplace,Kolkata,East
+O00366,C0134,2025-09-10,Shipped,Mobile App,Chennai,South
+O00367,C0182,2026-05-25,Delivered,Store,Patna,East
+O00368,C0139,31-31-2025,Delivered,Website,Patna,East
+O00369,C0035,2024-01-01,Delivered,Website,Bengaluru,South
+O00370,C0095,2025-04-26,Cancelled,Marketplace,Mumbai,West
+O00371,C0141,2026-03-12,Delivered,Website,Delhi,North
+O00372,C0269,2026-03-10,Delivered,Mobile App,Chandigarh,North
+O00373,C0166,2025-12-13,Shipped,Store,Chandigarh,North
+O00374,C0122,2024-08-03,Cancelled,Mobile App,Hyderabad,South
+O00375,C0252,2026-06-15,Shipped,Mobile App,Pune,West
+O00376,C0291,2024-05-27,Delivered,Store,Patna,East
+O00377,C0061,2026-10-18,Delivered,Marketplace,Ahmedabad,West
+O00378,C0266,2026-10-21,Delivered,Website,Chennai,South
+O00379,C0072,2025-02-22,Delivered,Marketplace,Pune,West
+O00380,C0067,2025-07-08,Processing,Website,Hyderabad,South
+O00381,C0283,2026-09-14,Delivered,Store,Jaipur,North
+O00382,C0006,2025-04-10,Delivered,Website,Kolkata,East
+O00383,C0067,2026-03-25,Delivered,Website,Hyderabad,South
+O00384,C0283,2025-08-22,Cancelled,Mobile App,Jaipur,North
+O00385,C0121,2026-06-20,Shipped,Store,Pune,West
+O00386,C0197,2026-10-11,Delivered,Store,Kolkata,East
+O00387,C0284,2026-03-05,Returned,Marketplace,Ahmedabad,West
+O00388,C0292,2025-10-19,Processing,Mobile App,Chennai,South
+O00389,C0090,2024-10-27,Cancelled,Website,Patna,East
+O00390,C0181,2024-04-01,Shipped,Marketplace,Patna,East
+O00391,C0145,2024-10-20,Delivered,Marketplace,Patna,East
+O00392,C0077,2026-02-19,Processing,Website,Mumbai,West
+O00393,C0100,2025-08-23,Cancelled,Marketplace,Ahmedabad,West
+O00394,C0248,2025-04-16,Delivered,Store,Chennai,South
+O00395,C0102,2025-01-03,Cancelled,Website,Hyderabad,South
+O00396,C0068,2026-03-05,Cancelled,Marketplace,Kolkata,East
+O00397,C0230,2026-04-17,Shipped,Store,Pune,West
+O00398,C0153,2026-10-07,Delivered,Store,Hyderabad,South
+O00399,C0250,2026-06-17,Delivered,Mobile App,Patna,East
+O00400,C0267,2024-09-15,Processing,Marketplace,Pune,West
+O00401,C0114,2024-06-01,Delivered,Marketplace,Hyderabad,South
+O00402,C0113,2025-02-04,Delivered,Mobile App,Bhubaneswar,East
+O00403,C0249,2026-09-30,Processing,Store,Pune,West
+O00404,C0248,2026-09-28,Shipped,Mobile App,Chennai,South
+O00405,C0227,2026-05-20,Delivered,Website,Delhi,North
+O00406,C0171,2025-12-23,Processing,Website,Mumbai,West
+O00407,C9999,2025-11-09,Delivered,Mobile App,Chandigarh,North
+O00408,C0013,2025-04-16,Shipped,Mobile App,Hyderabad,South
+O00409,C9999,2026-10-30,Processing,Store,Jaipur,North
+O00410,C9999,2025-07-15,Delivered,Website,Delhi,North
+O00411,C0232,2025-04-03,Delivered,Website,Ahmedabad,West
+O00412,C0211,2025-09-29,Processing,Mobile App,Patna,East
+O00413,C0165,2026-08-02,Shipped,Website,Chennai,South
+O00414,C0218,2026-10-11,Delivered,Store,Hyderabad,South
+O00415,C0149,2025-02-22,Processing,Marketplace,Ahmedabad,West
+O00416,C0276,2026-07-28,Delivered,Website,Chennai,South
+O00417,C0111,2025-07-27,Delivered,Website,Hyderabad,South
+O00418,C0076,2024-10-20,Delivered,Website,Mumbai,West
+O00419,C0086,2025-07-22,Shipped,Store,Delhi,North
+O00420,C0169,2024-07-11,Cancelled,Marketplace,Bengaluru,South
+O00421,C0141,2024-04-27,Returned,Website,Delhi,North
+O00422,C0171,2025-10-10,Cancelled,Mobile App,Mumbai,West
+O00423,C0002,2025-09-29,Delivered,Marketplace,Mumbai,West
+O00424,C0163,2024-02-11,Processing,Website,Bhubaneswar,East
+O00425,C0143,2024-10-14,Delivered,Store,Mumbai,West
+O00426,C0019,2026-02-28,Delivered,Mobile App,Bhubaneswar,East
+O00427,C0005,2024-11-21,Delivered,Marketplace,Bengaluru,South
+O00428,C0248,2026-04-01,Delivered,Mobile App,Chennai,South
+O00429,C0067,2025-11-13,Processing,Website,Hyderabad,South
+O00430,C0095,2025-04-28,Cancelled,Store,Mumbai,West
+O00431,C0193,2026-08-07,Shipped,Website,Bhubaneswar,East
+O00432,C0118,2024-10-09,Delivered,Website,Chandigarh,North
+O00433,C0052,2026-04-08,Processing,Website,Jaipur,North
+O00434,C0258,2026-02-02,Processing,Marketplace,Pune,West
+O00435,C0251,2026-07-31,Delivered,Marketplace,Chennai,South
+O00436,C0090,2024-06-21,Delivered,Mobile App,Patna,East
+O00437,C0052,2026-02-21,Delivered,Website,Jaipur,North
+O00438,C0111,2026-06-13,Delivered,Mobile App,Hyderabad,South
+O00439,C0010,2025-10-26,Delivered,Marketplace,Hyderabad,South
+O00440,C0293,2024-06-09,Shipped,Marketplace,Kolkata,East
+O00441,C0146,2026-10-02,Returned,Store,Chennai,South
+O00442,C0164,2026-01-13,Shipped,Marketplace,Bhubaneswar,East
+O00443,C0115,2024-10-10,Shipped,Website,Chennai,South
+O00444,C0106,2026-08-02,Delivered,Store,Pune,West
+O00445,C0134,2024-09-04,Shipped,Website,Chennai,South
+O00446,C0248,2025-03-06,Delivered,Marketplace,Chennai,South
+O00447,C0072,2024-10-30,Delivered,Website,Pune,West
+O00448,C0132,2025-04-11,Delivered,Mobile App,Chandigarh,North
+O00449,C0090,2026-09-18,Cancelled,Website,Patna,East
+O00450,C0256,2026-07-29,Delivered,Website,Ahmedabad,West
+O00451,C0132,2025-01-09,Shipped,Mobile App,Chandigarh,North
+O00452,C0125,2026-09-04,Delivered,Website,Bhubaneswar,East
+O00453,C0001,2025-05-30,Processing,Marketplace,Kolkata,East
+O00454,C0092,2024-05-14,Processing,Marketplace,Pune,West
+O00455,C0164,2026-08-24,Delivered,Marketplace,Bhubaneswar,East
+O00456,C0118,2025-06-22,Delivered,Marketplace,Chandigarh,North
+O00457,C0104,2025-03-03,Shipped,Marketplace,Patna,East
+O00458,C0200,2026-09-24,Delivered,Store,Patna,East
+O00459,C0167,2026-04-27,Processing,Mobile App,Delhi,North
+O00460,C0095,2025-10-19,Delivered,Store,Mumbai,West
+O00461,C0290,2026-06-14,Returned,Marketplace,Kolkata,East
+O00462,C0094,2025-11-26,Delivered,Store,Kolkata,East
+O00463,C0273,2026-07-26,Shipped,Mobile App,Ahmedabad,West
+O00464,C0156,2024-11-30,Delivered,Marketplace,Bhubaneswar,East
+O00465,C0195,2024-09-12,Delivered,Mobile App,Chandigarh,North
+O00466,C0047,2026-11-04,Delivered,Marketplace,Hyderabad,South
+O00467,C0118,2024-06-21,Shipped,Store,Chandigarh,North
+O00468,C0089,2024-12-23,Returned,Mobile App,Mumbai,West
+O00469,C0018,2024-10-22,Cancelled,Website,Jaipur,North
+O00470,C9999,2025-06-10,Delivered,Marketplace,Delhi,North
+O00471,C0207,2025-08-01,Cancelled,Website,Chennai,South
+O00472,C0217,2026-02-06,Shipped,Website,Chandigarh,North
+O00473,C0280,2026-06-19,Delivered,Marketplace,Hyderabad,South
+O00474,C0057,2024-09-03,Delivered,Marketplace,Kolkata,East
+O00475,C0273,2026-01-12,Delivered,Mobile App,Ahmedabad,West
+O00476,C0070,2025-09-06,Delivered,Marketplace,Ahmedabad,West
+O00477,C0072,2026-04-02,Delivered,Mobile App,Pune,West
+O00478,C0079,2024-05-24,Cancelled,Marketplace,Mumbai,West
+O00479,C0222,2026-05-13,Delivered,Website,Hyderabad,South
+O00480,C0250,2026-02-08,Shipped,Store,Patna,East
+O00481,C0202,2024-03-22,Delivered,Store,Ahmedabad,West
+O00482,C0167,2026-07-27,Shipped,Marketplace,Delhi,North
+O00483,C0052,2024-07-04,Shipped,Marketplace,Jaipur,North
+O00484,C0102,2024-07-10,Delivered,Store,Hyderabad,South
+O00485,C0113,2025-05-17,Cancelled,Store,Bhubaneswar,East
+O00486,C0266,2026-03-29,Shipped,Store,Chennai,South
+O00487,C0117,2025-12-14,Shipped,Mobile App,Ahmedabad,West
+O00488,C0252,2026-06-01,Shipped,Mobile App,Pune,West
+O00489,C0083,2025-02-02,Delivered,Mobile App,Kolkata,East
+O00490,C0094,2024-07-15,Delivered,Mobile App,Kolkata,East
+O00491,C0003,2025-10-31,Delivered,Website,Jaipur,North
+O00492,C0160,2025-08-19,Delivered,Mobile App,Mumbai,West
+O00493,C0073,2025-05-05,Returned,Store,Chennai,South
+O00494,C0070,2026-07-06,Processing,Marketplace,Ahmedabad,West
+O00495,C0025,2025-09-12,Delivered,Marketplace,Hyderabad,South
+O00496,C0105,2026-10-11,Delivered,Website,Bhubaneswar,East
+O00497,C0191,2026-04-03,Delivered,Mobile App,Patna,East
+O00498,C0098,2026-09-26,Delivered,Website,Hyderabad,South
+O00499,C0062,2026-03-19,Processing,Mobile App,Kolkata,East
+O00500,C0095,2024-06-20,Processing,Website,Mumbai,West
+O00501,C0129,2024-12-25,Delivered,Mobile App,Bhubaneswar,East
+O00502,C0226,2024-05-22,Cancelled,Marketplace,Kolkata,East
+O00503,C0020,2024-10-20,Cancelled,Mobile App,Hyderabad,South
+O00504,C0289,2024-05-31,Delivered,Store,Kolkata,East
+O00505,C0011,2026-06-03,Processing,Mobile App,Chennai,South
+O00506,C0216,2026-05-05,Delivered,Store,Mumbai,West
+O00507,C0154,2026-04-24,Delivered,Mobile App,Bhubaneswar,East
+O00508,C0211,2025-10-10,Delivered,Mobile App,Patna,East
+O00509,C0149,2025-09-13,Delivered,Mobile App,Ahmedabad,West
+O00510,C0050,2024-03-21,Delivered,Store,Jaipur,North
+O00511,C0057,2025-02-07,Returned,Marketplace,Kolkata,East
+O00512,C0222,2025-11-22,Delivered,Store,Hyderabad,South
+O00513,C0193,2025-11-18,Delivered,Store,Bhubaneswar,East
+O00514,C0039,2024-01-20,Processing,Marketplace,Bengaluru,South
+O00515,C0096,2024-07-06,Shipped,Website,Chennai,South
+O00516,C0254,2025-01-16,Delivered,Website,Patna,East
+O00517,C0219,2025-05-28,Processing,Mobile App,Ahmedabad,West
+O00518,C0229,2024-01-25,Returned,Website,Delhi,North
+O00519,C0022,2025-12-23,Delivered,Store,Chandigarh,North
+O00520,C0095,2025-03-20,Delivered,Store,Mumbai,West
+O00521,C0149,2024-10-16,Delivered,Store,Ahmedabad,West
+O00522,C0192,2024-09-19,Delivered,Store,Chandigarh,North
+O00523,C0285,2025-11-28,Delivered,Marketplace,Chandigarh,North
+O00524,C0076,2025-10-20,Delivered,Store,Mumbai,West
+O00525,C0097,2024-09-03,Delivered,Website,Kolkata,East
+O00526,C0285,2024-11-17,Shipped,Marketplace,Chandigarh,North
+O00527,C0064,2024-04-17,Cancelled,Store,Ahmedabad,West
+O00528,C0290,2024-03-21,Cancelled,Website,Kolkata,East
+O00529,C0042,2026-04-25,Delivered,Website,Chennai,South
+O00530,C0113,2025-04-21,Returned,Mobile App,Bhubaneswar,East
+O00531,C0004,2025-12-16,Shipped,Marketplace,Kolkata,East
+O00532,C0168,2025-06-17,Delivered,Marketplace,Delhi,North
+O00533,C0118,31-31-2025,Delivered,Website,Chandigarh,North
+O00534,C0055,2024-01-01,Cancelled,Website,Delhi,North
+O00535,C0189,2025-03-16,Shipped,Store,Jaipur,North
+O00536,C0058,2024-06-25,Processing,Store,Bhubaneswar,East
+O00537,C0145,2026-09-08,Delivered,Marketplace,Patna,East
+O00538,C0025,2025-08-09,Delivered,Marketplace,Hyderabad,South
+O00539,C0130,2024-10-08,Delivered,Marketplace,Hyderabad,South
+O00540,C0172,2026-09-28,Delivered,Marketplace,Delhi,North
+O00541,C0013,2024-02-03,Delivered,Website,Hyderabad,South
+O00542,C0220,2026-09-06,Shipped,Website,Mumbai,West
+O00543,C0130,2024-07-07,Delivered,Website,Hyderabad,South
+O00544,C0275,2024-04-09,Delivered,Website,Bhubaneswar,East
+O00545,C0175,2026-10-07,Delivered,Store,Hyderabad,South
+O00546,C0279,2024-08-05,Delivered,Website,Jaipur,North
+O00547,C0245,2024-05-16,Returned,Mobile App,Ahmedabad,West
+O00548,C0246,31-31-2025,Delivered,Store,Patna,East
+O00549,C0212,2026-01-10,Returned,Marketplace,Hyderabad,South
+O00550,C0214,2024-05-15,Delivered,Mobile App,Patna,East
+O00551,C0198,2024-10-08,Delivered,Website,Chandigarh,North
+O00552,C0152,2025-01-24,Shipped,Marketplace,Bhubaneswar,East
+O00553,C0075,2025-06-05,Shipped,Marketplace,Patna,East
+O00554,C0137,2024-04-14,Returned,Store,Hyderabad,South
+O00555,C0281,2025-07-03,Delivered,Website,Patna,East
+O00556,C0105,2024-02-05,Returned,Website,Bhubaneswar,East
+O00557,C0210,2026-06-28,Delivered,Store,Bhubaneswar,East
+O00558,C0112,2025-10-05,in progress ,Marketplace,Chandigarh,North
+O00559,C0252,2026-06-12,Processing,Store,Pune,West
+O00560,C0196,2026-01-16,Delivered,Mobile App,Chandigarh,North
+O00561,C0073,2026-06-11,Delivered,Mobile App,Chennai,South
+O00562,C0009,2025-02-04,Shipped,Website,Chandigarh,North
+O00563,C0274,2025-01-17,Delivered,Website,Ahmedabad,West
+O00564,C0090,2024-08-13,Shipped,Mobile App,Patna,East
+O00565,C0267,2025-12-25,Processing,Store,Pune,West
+O00566,C0009,2025-03-17,Delivered,Mobile App,Chandigarh,North
+O00567,C9999,2024-04-18,Delivered,Store,Chandigarh,North
+O00568,C0013,2026-07-07,Delivered,Store,Hyderabad,South
+O00569,C0137,2024-10-21,Delivered,Mobile App,Hyderabad,South
+O00570,C0281,2025-06-06,Returned,Mobile App,Patna,East
+O00571,C0041,2026-07-30,Processing,Marketplace,Patna,East
+O00572,C0208,2024-04-15,Returned,Marketplace,Delhi,North
+O00573,C0030,2026-06-11,Delivered,Store,Pune,West
+O00574,C0085,2025-11-19,Delivered,Marketplace,Jaipur,North
+O00575,C0170,2024-07-23,Delivered,Website,Bengaluru,South
+O00576,C0071,2024-05-13,Delivered,Marketplace,Hyderabad,South
+O00577,C0206,2026-05-06,Processing,Mobile App,Jaipur,North
+O00578,C0247,2026-06-10,Delivered,Marketplace,Hyderabad,South
+O00579,C0231,2024-09-29,Processing,Store,Hyderabad,South
+O00580,C0020,2024-01-19,Shipped,Marketplace,Hyderabad,South
+O00581,C0276,2026-07-23,Delivered,Marketplace,Chennai,South
+O00582,C0136,2025-09-06,Cancelled,Website,Bhubaneswar,East
+O00583,C0039,2025-07-14,Delivered,Store,Bengaluru,South
+O00584,C0288,2025-11-03,Delivered,Mobile App,Hyderabad,South
+O00585,C0213,2024-11-27,Cancelled,Mobile App,Ahmedabad,West
+O00586,C0139,2025-01-01,Delivered,Store,Patna,East
+O00587,C0176,2024-11-24,Delivered,Mobile App,Patna,East
+O00588,C0102,2024-03-26,Delivered,Mobile App,Hyderabad,South
+O00589,C0069,2024-07-15,Shipped,Website,Pune,West
+O00590,C0055,2024-04-22,Returned,Mobile App,Delhi,North
+O00591,C0049,2025-06-25,Processing,Marketplace,Hyderabad,South
+O00592,C0052,2026-04-06,Processing,Website,Jaipur,North
+O00593,C0042,2025-11-15,Delivered,Website,Chennai,South
+O00594,C0253,2025-05-02,Delivered,Mobile App,Jaipur,North
+O00595,C0128,2024-09-28,Shipped,Mobile App,Bengaluru,South
+O00596,C0175,2025-02-26,Delivered,Mobile App,Hyderabad,South
+O00597,C0200,2025-12-24,Delivered,Mobile App,Patna,East
+O00598,C0179,2025-09-12,Shipped,Store,Bengaluru,South
+O00599,C0190,2025-06-05,Shipped,Marketplace,Ahmedabad,West
+O00600,C0247,2025-01-31,Delivered,Marketplace,Hyderabad,South
+O00601,C0119,2026-04-21,Cancelled,Mobile App,Delhi,North
+O00602,C0175,2025-04-29,Shipped,Website,Hyderabad,South
+O00603,C0219,2025-12-15,Returned,Store,Ahmedabad,West
+O00604,C0152,2026-08-01,Delivered,Store,Bhubaneswar,East
+O00605,C0088,2026-02-06,Delivered,Mobile App,Delhi,North
+O00606,C0143,2025-10-08,Delivered,Mobile App,Mumbai,West
+O00607,C0287,2026-09-08,Delivered,Mobile App,Chennai,South
+O00608,C0269,2024-07-10,Delivered,Marketplace,Chandigarh,North
+O00609,C0236,2024-12-03,Shipped,Marketplace,Delhi,North
+O00610,C0098,2026-09-11,Returned,Website,Hyderabad,South
+O00611,C0148,2026-10-23,Shipped,Website,Chennai,South
+O00612,C0194,2024-09-08,Delivered,Mobile App,Chennai,South
+O00613,C0182,2024-02-04,Processing,Mobile App,Patna,East
+O00614,C0281,2026-08-28,Delivered,Mobile App,Patna,East
+O00615,C0153,2024-11-20,Delivered,Store,Hyderabad,South
+O00616,C0207,2025-04-14,Processing,Marketplace,Chennai,South
+O00617,C0189,2025-05-09,in progress ,Mobile App,Jaipur,North
+O00618,C0203,2025-03-30,Processing,Website,Bhubaneswar,East
+O00619,C0102,2026-10-05,Delivered,Store,Hyderabad,South
+O00620,C0095,2025-03-03,Processing,Website,Mumbai,West
+O00621,C0255,2025-06-24,Processing,Website,Bengaluru,South
+O00622,C0209,2025-02-02,Delivered,Mobile App,Hyderabad,South
+O00623,C0188,2024-02-13,Processing,Marketplace,Kolkata,East
+O00624,C0200,2026-03-25,Cancelled,Website,Patna,East
+O00625,C0112,2025-06-04,Cancelled,Marketplace,Chandigarh,North
+O00626,C0108,2025-06-24,Delivered,Website,Jaipur,North
+O00627,C0024,2025-03-10,Delivered,Marketplace,Ahmedabad,West
+O00628,C0149,2025-08-08,Delivered,Website,Ahmedabad,West
+O00629,C0170,2024-07-29,Delivered,Marketplace,Bengaluru,South
+O00630,C0080,2026-03-26,Shipped,Store,Ahmedabad,West
+O00631,C0175,2024-03-02,Delivered,Mobile App,Hyderabad,South
+O00632,C0129,2025-01-28,Processing,Store,Bhubaneswar,East
+O00633,C0060,2026-03-03,Delivered,Website,Jaipur,North
+O00634,C0165,2024-04-21,Delivered,Mobile App,Chennai,South
+O00635,C0230,2024-10-13,Processing,Store,Pune,West
+O00636,C0204,2025-06-22,Delivered,Mobile App,Kolkata,East
+O00637,C0085,2024-07-27,Delivered,Mobile App,Jaipur,North
+O00638,C0063,2025-01-24,Delivered,Website,Ahmedabad,West
+O00639,C0053,2026-03-26,Delivered,Website,Mumbai,West
+O00640,C0266,2026-05-09,Delivered,Marketplace,Chennai,South
+O00641,C0245,2024-05-05,Delivered,Store,Ahmedabad,West
+O00642,C0202,2026-01-19,Delivered,Marketplace,Ahmedabad,West
+O00643,C0065,2024-03-18,Cancelled,Website,Pune,West
+O00644,C0146,2025-12-11,Delivered,Store,Chennai,South
+O00645,C0232,2025-07-16,Delivered,Website,Ahmedabad,West
+O00646,C0067,2025-10-17,Delivered,Mobile App,Hyderabad,South
+O00647,C0144,2024-12-26,Processing,Marketplace,Hyderabad,South
+O00648,C0114,2025-02-02,Delivered,Website,Hyderabad,South
+O00649,C0053,2025-04-02,Cancelled,Website,Mumbai,West
+O00650,C0247,2026-09-18,Delivered,Mobile App,Hyderabad,South
+O00651,C0244,2024-07-18,Delivered,Store,Bengaluru,South
+O00652,C0245,2024-01-14,Delivered,Mobile App,Ahmedabad,West
+O00653,C0153,2024-12-09,Delivered,Marketplace,Hyderabad,South
+O00654,C0004,2024-03-21,Delivered,Marketplace,Kolkata,East
+O00655,C0146,2025-09-13,Delivered,Store,Chennai,South
+O00656,C0089,2024-08-04,Processing,Mobile App,Mumbai,West
+O00657,C0047,2025-05-16,Delivered,Store,Hyderabad,South
+O00658,C0165,2025-06-17,Processing,Marketplace,Chennai,South
+O00659,C0241,2024-12-25,Delivered,Mobile App,Delhi,North
+O00660,C0219,2025-10-31,Shipped,Website,Ahmedabad,West
+O00661,C0083,2026-03-16,Delivered,Website,Kolkata,East
+O00662,C0058,2025-03-14,Delivered,Marketplace,Bhubaneswar,East
+O00663,C0284,2026-09-28,Shipped,Store,Ahmedabad,West
+O00664,C0035,2025-12-11,Processing,Mobile App,Bengaluru,South
+O00665,C0245,2025-07-21,Shipped,Mobile App,Ahmedabad,West
+O00666,C0075,2026-03-25,Delivered,Mobile App,Patna,East
+O00667,C0207,2024-08-02,Delivered,Mobile App,Chennai,South
+O00668,C0151,2025-01-29,Delivered,Marketplace,Kolkata,East
+O00669,C0005,2025-10-30,Returned,Mobile App,Bengaluru,South
+O00670,C0118,2026-07-18,Delivered,Marketplace,Chandigarh,North
+O00671,C0028,2026-05-15,Delivered,Mobile App,Jaipur,North
+O00672,C0147,2024-03-07,Delivered,Website,Bhubaneswar,East
+O00673,C0227,2025-12-13,Delivered,Store,Delhi,North
+O00674,C0107,2024-02-24,Processing,Store,Mumbai,West
+O00675,C0076,2024-03-03,Cancelled,Website,Mumbai,West
+O00676,C0272,2025-07-18,Delivered,Mobile App,Pune,West
+O00677,C0226,2025-06-04,Processing,Store,Kolkata,East
+O00678,C0130,2024-03-17,Delivered,Marketplace,Hyderabad,South
+O00679,C0255,2026-03-19,Processing,Store,Bengaluru,South
+O00680,C0111,2026-09-20,Delivered,Website,Hyderabad,South
+O00681,C0027,2026-08-01,Processing,Mobile App,Bengaluru,South
+O00682,C0121,2026-01-26,Shipped,Store,Pune,West
+O00683,C0083,2024-09-03,Delivered,Marketplace,Kolkata,East
+O00684,C0093,2025-01-21,Delivered,Website,Hyderabad,South
+O00685,C0026,2025-07-01,Delivered,Marketplace,Delhi,North
+O00686,C0171,2026-02-11,Delivered,Store,Mumbai,West
+O00687,C0198,2024-10-18,Delivered,Marketplace,Chandigarh,North
+O00688,C0203,2026-09-09,Delivered,Store,Bhubaneswar,East
+O00689,C0084,2025-02-22,Shipped,Website,Pune,West
+O00690,C0085,2026-01-07,Cancelled,Marketplace,Jaipur,North
+O00691,C0034,2024-09-16,Shipped,Website,Delhi,North
+O00692,C0168,2025-01-13,Cancelled,Store,Delhi,North
+O00693,C0175,2025-06-18,Returned,Website,Hyderabad,South
+O00694,C0059,2024-05-24,Delivered,Store,Jaipur,North
+O00695,C0195,2026-09-21,Delivered,Website,Chandigarh,North
+O00696,C0135,2024-11-27,Delivered,Marketplace,Ahmedabad,West
+O00697,C0067,2025-01-12,Processing,Marketplace,Hyderabad,South
+O00698,C0243,2025-09-28,Delivered,Marketplace,Bhubaneswar,East
+O00699,C0004,2024-01-31,Delivered,Store,Kolkata,East
+O00700,C0118,2026-09-07,Delivered,Store,Chandigarh,North
+O00701,C0186,2025-07-03,Delivered,Store,Bengaluru,South
+O00702,C0225,2026-03-26,Processing,Mobile App,Chennai,South
+O00703,C0131,2025-11-04,Shipped,Mobile App,Chandigarh,North
+O00704,C0157,2024-01-25,Delivered,Website,Ahmedabad,West
+O00705,C0185,2025-06-19,Delivered,Website,Chennai,South
+O00706,C0276,2026-03-01,Processing,Store,Chennai,South
+O00707,C0277,2026-02-19,Shipped,Mobile App,Kolkata,East
+O00708,C0089,2024-04-11,Shipped,Mobile App,Mumbai,West
+O00709,C0024,2024-03-02,Delivered,Store,Ahmedabad,West
+O00710,C0282,2024-10-10,Delivered,Marketplace,Pune,West
+O00711,C0222,2026-03-09,Delivered,Website,Hyderabad,South
+O00712,C0278,2025-10-25,Delivered,Marketplace,Patna,East
+O00713,C0271,2026-09-20,Processing,Website,Hyderabad,South
+O00714,C0184,2026-07-19,Cancelled,Mobile App,Hyderabad,South
+O00715,C0198,2025-01-13,Processing,Website,Chandigarh,North
+O00716,C0028,2025-06-25,Processing,Marketplace,Jaipur,North
+O00717,C0295,2024-02-06,Returned,Website,Jaipur,North
+O00718,C0091,2026-10-27,Delivered,Marketplace,Patna,East
+O00719,C0031,2025-12-20,Returned,Website,Jaipur,North
+O00720,C0186,2025-04-10,Returned,Store,Bengaluru,South
+O00721,C0045,2026-10-29,Delivered,Marketplace,Patna,East
+O00722,C0264,2024-10-16,Returned,Mobile App,Jaipur,North
+O00723,C0225,2025-06-08,Delivered,Mobile App,Chennai,South
+O00724,C0163,2025-04-11,Delivered,Marketplace,Bhubaneswar,East
+O00725,C0167,2024-08-07,Delivered,Marketplace,Delhi,North
+O00726,C0169,2025-08-27,Shipped,Store,Bengaluru,South
+O00727,C0057,2025-11-21,Delivered,Mobile App,Kolkata,East
+O00728,C0119,2024-05-14,Delivered,Store,Delhi,North
+O00729,C0049,2025-03-29,Returned,Marketplace,Hyderabad,South
+O00730,C0293,2026-05-27,Returned,Website,Kolkata,East
+O00731,C0292,2025-08-14,Delivered,Marketplace,Chennai,South
+O00732,C0161,2025-06-06,Delivered,Store,Jaipur,North
+O00733,C0036,2024-02-01,Processing,Website,Bhubaneswar,East
+O00734,C0078,2024-08-26,Delivered,Store,Delhi,North
+O00735,C0092,2024-01-18,Cancelled,Mobile App,Pune,West
+O00736,C0221,2024-12-10,Delivered,Mobile App,Pune,West
+O00737,C0109,2026-01-30,Delivered,Website,Ahmedabad,West
+O00738,C0261,2026-09-09,Cancelled,Marketplace,Chennai,South
+O00739,C0070,2024-11-14,Delivered,Website,Ahmedabad,West
+O00740,C0019,2025-03-01,Returned,Marketplace,Bhubaneswar,East
+O00741,C0172,2024-04-06,Delivered,Store,Delhi,North
+O00742,C0083,2024-07-02,Delivered,Website,Kolkata,East
+O00743,C0008,2026-10-23,Delivered,Store,Delhi,North
+O00744,C0221,2026-03-12,Returned,Marketplace,Pune,West
+O00745,C0076,2025-06-07,Delivered,Store,Mumbai,West
+O00746,C0044,2026-02-17,Delivered,Mobile App,Kolkata,East
+O00747,C0188,2026-10-19,Delivered,Marketplace,Kolkata,East
+O00748,C0202,2026-03-02,Returned,Store,Ahmedabad,West
+O00749,C0261,2024-06-28,Processing,Mobile App,Chennai,South
+O00750,C0198,2024-09-07,Returned,Marketplace,Chandigarh,North
+O00751,C0291,2026-04-25,Delivered,Store,Patna,East
+O00752,C0081,2025-03-04,Delivered,Marketplace,Ahmedabad,West
+O00753,C0228,2026-08-05,Delivered,Store,Ahmedabad,West
+O00754,C0248,2024-12-30,Processing,Website,Chennai,South
+O00755,C0063,2025-02-09,Delivered,Marketplace,Ahmedabad,West
+O00756,C0078,2026-06-25,Delivered,Mobile App,Delhi,North
+O00757,C0026,2026-07-29,Delivered,Mobile App,Delhi,North
+O00758,C0135,2025-06-12,Processing,Store,Ahmedabad,West
+O00759,C0130,2024-11-11,Delivered,Mobile App,Hyderabad,South
+O00760,C0273,2024-04-23,Delivered,Store,Ahmedabad,West
+O00761,C0118,2026-08-27,Shipped,Store,Chandigarh,North
+O00762,C0045,2026-05-26,Returned,Marketplace,Patna,East
+O00763,C0281,2026-10-14,Delivered,Mobile App,Patna,East
+O00764,C0070,2024-07-02,Delivered,Website,Ahmedabad,West
+O00765,C0219,2026-10-01,Cancelled,Mobile App,Ahmedabad,West
+O00766,C0296,2026-08-31,Shipped,Store,Chennai,South
+O00767,C0075,2024-04-03,Delivered,Website,Patna,East
+O00768,C0279,2026-06-10,Delivered,Marketplace,Jaipur,North
+O00769,C0290,2026-05-23,Shipped,Store,Kolkata,East
+O00770,C0106,2026-05-23,Delivered,Website,Pune,West
+O00771,C0038,2025-09-17,Shipped,Store,Jaipur,North
+O00772,C0066,2026-09-03,Processing,Mobile App,Bhubaneswar,East
+O00773,C0212,2026-01-28,Delivered,Mobile App,Hyderabad,South
+O00774,C0055,2024-10-06,Processing,Mobile App,Delhi,North
+O00775,C0168,2026-03-23,Delivered,Website,Delhi,North
+O00776,C0128,2025-02-03,Delivered,Marketplace,Bengaluru,South
+O00777,C0283,2025-10-04,Shipped,Mobile App,Jaipur,North
+O00778,C0084,2024-11-27,Processing,Marketplace,Pune,West
+O00779,C0210,2026-08-17,Delivered,Website,Bhubaneswar,East
+O00780,C0088,2025-04-26,Delivered,Marketplace,Delhi,North
+O00781,C0133,2026-08-05,Processing,Website,Ahmedabad,West
+O00782,C0163,2024-03-23,Processing,Marketplace,Bhubaneswar,East
+O00783,C0284,2026-05-01,Processing,Website,Ahmedabad,West
+O00784,C0054,2025-05-30,Shipped,Mobile App,Chennai,South
+O00785,C0058,2026-02-08,Delivered,Marketplace,Bhubaneswar,East
+O00786,C0139,2026-08-09,Delivered,Mobile App,Patna,East
+O00787,C0132,2025-01-07,Delivered,Mobile App,Chandigarh,North
+O00788,C0205,2025-12-16,Delivered,Mobile App,Mumbai,West
+O00789,C0224,2025-05-15,Delivered,Mobile App,Hyderabad,South
+O00790,C0081,2024-05-11,Processing,Website,Ahmedabad,West
+O00791,C0206,2025-09-02,Cancelled,Website,Jaipur,North
+O00792,C0001,2024-03-28,Processing,Mobile App,Kolkata,East
+O00793,C0075,2025-01-01,Delivered,Mobile App,Patna,East
+O00794,C0047,2026-08-22,Cancelled,Store,Hyderabad,South
+O00795,C0222,2026-05-14,Delivered,Mobile App,Hyderabad,South
+O00796,C0165,2024-04-05,Delivered,Mobile App,Chennai,South
+O00797,C0091,2025-02-27,Cancelled,Store,Patna,East
+O00798,C0233,2024-08-02,Delivered,Marketplace,Pune,West
+O00799,C0096,2026-08-02,Processing,Website,Chennai,South
+O00800,C0236,2026-10-27,Shipped,Marketplace,Delhi,North
+O00341,C0119,2024-07-22,Shipped,Mobile App,Delhi,North
+O00347,C0140,2025-10-14,Shipped,Store,Jaipur,North
+O00436,C0090,2024-06-21,Delivered,Mobile App,Patna,East
+O00201,C0157,2025-10-04,Delivered,Website,Ahmedabad,West
+O00604,C0152,2026-08-01,Delivered,Store,Bhubaneswar,East
+O00429,C0067,2025-11-13,Processing,Website,Hyderabad,South
